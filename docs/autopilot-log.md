@@ -9,7 +9,7 @@ Newest run first. Keep the last 20 runs.
 ## Approved
 
 - **2026-11-25 — 42 clinical pages, dated reviewed-by (PR #9).** Zubair Fayyaz, PT, DPT and Justin Jwad, DC reviewed and approved all 42 queued pages on 2026-11-25 (relayed by Yousef; mapping confirmed). Reviewer of record: Justin Jwad, DC on the 34 musculoskeletal pages; Zubair Fayyaz, PT, DPT on the 8 PT-scope pages. 41 stamped with "Reviewed by <name> on November 25, 2026" + `reviewedBy`/`lastReviewed` schema. Full record: docs/clinical-review-queue.md.
-- **Held → shipping 2026-12-03:** /services/functional-capacity-evaluation.html — approved by Zubair 2026-11-25; the freeze lifted with the Dec 2 read (4 reads after Nov 7), and the byline stamp ships as its own PR (see the 2026-12-03 run).
+- **2026-12-03 — FCE service page reviewed-by byline (PR #23).** /services/functional-capacity-evaluation.html stamped "Reviewed by Zubair Fayyaz, PT, DPT on November 25, 2026" + `accountablePerson`/`reviewedBy`/`lastReviewed` schema, from the recorded 2026-11-25 approval; the rank-experiment freeze lifted with the Dec 2 read.
 
 ## Runs
 

@@ -1,6 +1,6 @@
 # Proof — Clinical review record (dated reviewed-by bylines)
 
-**Status — 2026-11-25:** Zubair Fayyaz, PT, DPT and Justin Jwad, DC reviewed and approved all 42 pages on 2026-11-25 (relayed by Yousef). Reviewer of record: **Justin Jwad, DC** for the 34 musculoskeletal pages (the "Justin or Zubair" + "Either" groups); **Zubair Fayyaz, PT, DPT** for the 8 PT-scope pages. **41 pages stamped** with the dated "Reviewed by <name> — November 25, 2026" byline + `reviewedBy`/`lastReviewed` schema (PR to follow). **1 held:** `/services/functional-capacity-evaluation.html` is frozen for the Nov-7 rank experiment and lacks the base oversight markup — approved by Zubair 2026-11-25 but byline deferred until the freeze lifts.
+**Status — 2026-11-25:** Zubair Fayyaz, PT, DPT and Justin Jwad, DC reviewed and approved all 42 pages on 2026-11-25 (relayed by Yousef). Reviewer of record: **Justin Jwad, DC** for the 34 musculoskeletal pages (the "Justin or Zubair" + "Either" groups); **Zubair Fayyaz, PT, DPT** for the 8 PT-scope pages. **41 pages stamped** with the dated "Reviewed by <name> — November 25, 2026" byline + `reviewedBy`/`lastReviewed` schema (PR to follow). **FCE page:** approved by Zubair 2026-11-25; byline was held for the Nov-7 rank freeze and stamped 2026-12-03 once the freeze lifted (4 weekly reads through Dec 2).
 
 Clinical oversight (`accountablePerson`) remains Zubair Fayyaz, PT, DPT site-wide. The ~50 clinical guides carry Zubair's earlier dated review and are not listed here.
 
@@ -56,7 +56,7 @@ Clinical oversight (`accountablePerson`) remains Zubair Fayyaz, PT, DPT site-wid
 | 2 | /conditions/post-surgical-rehab.html | Post-Surgical Rehab Treatment — Sterling Heights, MI | Zubair Fayyaz, PT, DPT | 2026-11-25 |
 | 3 | /conditions/work-injury.html | Work Injury Rehab Treatment — Sterling Heights, MI | Zubair Fayyaz, PT, DPT | 2026-11-25 |
 | 4 | /services/balance-fall-prevention-therapy.html | Balance & Fall Prevention Therapy | Zubair Fayyaz, PT, DPT | 2026-11-25 |
-| 5 | /services/functional-capacity-evaluation.html | Functional Capacity Evaluation (FCE) in Sterling Heights, MI | Zubair Fayyaz, PT, DPT — **byline held (page frozen)** | 2026-11-25 |
+| 5 | /services/functional-capacity-evaluation.html | Functional Capacity Evaluation (FCE) in Sterling Heights, MI | Zubair Fayyaz, PT, DPT — byline stamped 2026-12-03 after the freeze lifted | 2026-11-25 |
 | 6 | /services/geriatric-physical-therapy.html | Geriatric Physical Therapy | Zubair Fayyaz, PT, DPT | 2026-11-25 |
 | 7 | /services/post-surgical-rehabilitation.html | Post-Surgical Rehabilitation | Zubair Fayyaz, PT, DPT | 2026-11-25 |
 | 8 | /services/work-injury-rehabilitation.html | Work Injury Rehabilitation | Zubair Fayyaz, PT, DPT | 2026-11-25 |
