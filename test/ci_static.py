@@ -81,6 +81,12 @@ for dirpath, dirs, files in os.walk(root):
             schema_problems(rel, json.loads(block))
         if re.search(r"bookable now", html, re.I):
             problems.append(f"{rel}: claims bookable now (Proof opens Feb 2027)")
+        # Claims the autopilot policy never allows (cost promises, "computerized testing", carrier sweeps).
+        banned = re.search(r"(?:typically|usually|often) \$0|nothing out of pocket|owe nothing|usually nothing|"
+                           r"little (?:to|or) no (?:out-of-pocket|cost)|computeri[sz]ed|"
+                           r"all major plans|all carriers|\bno visit cap\b|a menudo \$0|computarizad", html, re.I)
+        if banned:
+            problems.append(f"{rel}: banned claim '{banned.group(0)}'")
         if re.search(r"DEMO-|Staging build", html):
             problems.append(f"{rel}: staging text")
         for href in re.findall(r'(?:href|src)="([^"]+)"', html):
