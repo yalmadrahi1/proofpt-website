@@ -60,3 +60,17 @@ Clinical oversight (`accountablePerson`) remains Zubair Fayyaz, PT, DPT site-wid
 | 6 | /services/geriatric-physical-therapy.html | Geriatric Physical Therapy | Zubair Fayyaz, PT, DPT | 2026-11-25 |
 | 7 | /services/post-surgical-rehabilitation.html | Post-Surgical Rehabilitation | Zubair Fayyaz, PT, DPT | 2026-11-25 |
 | 8 | /services/work-injury-rehabilitation.html | Work Injury Rehabilitation | Zubair Fayyaz, PT, DPT | 2026-11-25 |
+
+## Post-review edits for the reviewers' awareness — 2026-12-03 (autopilot, non-clinical)
+
+No clinical statement changed; these pages keep their Nov 25 reviewed-by byline. Policy "Never" claims were removed
+(cost promises such as "often $0" / "little to no out-of-pocket"; "computerized" testing → "measured"/"instrumented").
+If a reviewer wants to re-confirm, the PR diff shows every sentence.
+
+| Page | Change |
+|---|---|
+| /conditions/auto-accident-injury.html | meta + lead: "often little to no out-of-pocket cost" → share depends on PIP coverage level; "Computerized" → "Measured" testing |
+| /conditions/back-pain.html | "computerized range-of-motion measurement" → "measured range-of-motion testing" |
+| /conditions/elbow-wrist-hand-pain.html | "our computerized dynamometry" → "grip dynamometry" |
+| /conditions/work-injury.html | FAQ: "computerized strength and range-of-motion instrumentation" → "instrumented strength and range-of-motion testing" |
+| /services/work-injury-rehabilitation.html | link added to the FCE service page (no text change) |

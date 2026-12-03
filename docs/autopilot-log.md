@@ -9,9 +9,35 @@ Newest run first. Keep the last 20 runs.
 ## Approved
 
 - **2026-11-25 — 42 clinical pages, dated reviewed-by (PR #9).** Zubair Fayyaz, PT, DPT and Justin Jwad, DC reviewed and approved all 42 queued pages on 2026-11-25 (relayed by Yousef; mapping confirmed). Reviewer of record: Justin Jwad, DC on the 34 musculoskeletal pages; Zubair Fayyaz, PT, DPT on the 8 PT-scope pages. 41 stamped with "Reviewed by <name> on November 25, 2026" + `reviewedBy`/`lastReviewed` schema. Full record: docs/clinical-review-queue.md.
-- **Held:** /services/functional-capacity-evaluation.html — approved by Zubair 2026-11-25 but frozen for the rank experiment; stamp its reviewed-by byline (Zubair, 2026-11-25) when the freeze lifts.
+- **Held → shipping 2026-12-03:** /services/functional-capacity-evaluation.html — approved by Zubair 2026-11-25; the freeze lifted with the Dec 2 read (4 reads after Nov 7), and the byline stamp ships as its own PR (see the 2026-12-03 run).
 
 ## Runs
+
+### 2026-12-03 — scheduled autopilot
+
+**Google guidance checked (2026-12-03):** The **December 2026 core update** was preannounced on the Search Status Dashboard on Nov 24 ("scheduled to be released in December 2026"; focus: longer/complex questions and personalization). A Google spokesperson told SER "not imminent". No rollout start found as of Dec 3 (SER Nov 24, SEJ Nov 24). The ranking-incident history page could not be fetched this run (permission timeout), so that gap is flagged. November 2026 core update: completed ≈Nov 24. Impact: avoid broad content rewrites until the December update completes plus one full week; technical and accuracy fixes only. Search Console, GA4, GBP and the generative-AI setting are not accessible to this session (owner-gated, unchanged gap).
+
+**Dec 1 core-update re-check:** The decision rule needs Search Console, which is not accessible, so **no decision recorded**. Eastpointe/Roseville and the 8 short condition pages stay frozen. Decision needed: Yousef or Ali pulls GSC per docs/core-update-compliance-2026-11.md §4.
+
+**FCE/Macomb freeze:** The policy's condition (4 weekly reads after Nov 7) is met by the campaign dates Nov 11, 18, 25 and Dec 2, so the freeze is lifted from this run. The FCE byline stamp (Zubair, 2026-11-25, recorded) ships as its own PR.
+
+**Data used:** Semrush connector, Position Tracking 31708634_5685808 (desktop, Sterling Heights), Nov 25 → **Dec 2** (estimates). Visibility 0.77% → **9.07%**. Ranking: "functional capacity evaluation sterling heights" **#1** (Macomb page, AIO), "functional capacity evaluation near me" #7→**#8** (Macomb), "workers compensation PT near me" #12→**#15** (Macomb), "workers comp physical therapy michigan" **#4** (guides/workers-comp-physical-therapy-michigan.html, AIO), "proof physical therapy" **#2** (home), "physical rehab" #37 (/services/), "no fault physical therapy michigan" #58 (home), "dry needling sterling heights mi" #91 (chiropractic page). Not in the top 100: "physical therapy sterling heights" (~110/mo est.), "functional capacity evaluation michigan", "physical therapy after car accident", "shockwave therapy near me" and 7 generic terms. Site Audit (crawl finished Nov 27): **errors 195 → 6** (the 6 expected WebApplication rating items), warnings 14, notices 9, 149 healthy / 172 crawled. Units used ≈ 2,400 (left 45,520). Projects-tool docs (weekly-rank / baseline / semrush-monthly) were not reachable from this session, so live connector data was used.
+
+**PR #22** (autopilot/2026-12-03-run). All changes are pre-approved scope.
+1. **Never-allowed cost claims removed**: "often $0", "little to no out-of-pocket", "owe nothing" and "usually nothing" → "what you owe, if anything, depends on your PIP level and any deductible" (the site's existing wording). Files: index.html, es/index.html, faq.html, insurance.html, conditions/auto-accident-injury.html, guides/michigan-no-fault-physical-therapy-guide.html, guides/physical-therapy-cost-michigan.html, guides/physical-therapy-after-car-accident.html, guides/michigan-car-accident-statistics.html, tools/coverage-checker.html (output text only, no calculation change). Data point: the policy "Never" list. Acceptance: ci_static has 0 banned-claim hits.
+2. **"Computerized testing" claim removed** (→ measured/instrumented): conditions/back-pain, elbow-wrist-hand-pain, work-injury, auto-accident-injury; programs/for-attorneys, for-employers, balance-fall-prevention, sports-performance; proof-of-outcomes; what-to-expect; llms.txt.
+3. **FCE contextual links** to /services/functional-capacity-evaluation.html from guides/return-to-work-after-injury-fce.html, services/work-injury-rehabilitation.html and programs/for-employers.html. Data point: FCE queries rank via the Macomb page, not the service page. Baseline: the FCE page is not in the top 100 for any tracked FCE term. Acceptance: the service page enters the top 100 for an FCE term, or becomes the ranking URL. Follow-up: Dec 16 read.
+4. **Sitemap**: added /areas-served/macomb-township-mi/ and /areas-served/utica-mi/ (indexable, self-canonical, previously missing). lastmod 2026-12-03 for the 21 changed URLs.
+5. **Test**: test/ci_static.py fails on the banned claim phrases (verified it flags 16 pages on the old main).
+
+Skipped / held, and why:
+- **"no set/hard visit cap" wording** (no-fault and Medicare, about 10 pages): accurate as stated (no statutory visit count; the limit is the PIP dollar level or medical necessity) and not the literal banned phrase. Left as is. **Decision for Yousef:** does the "no visit cap" ban cover these accurate legal statements?
+- **Workers' comp "$0 to you for authorized care"**: accurate for Michigan workers' comp. Kept.
+- Eastpointe/Roseville and the 8 short condition pages: still frozen (no Dec 1 decision). FCE title/meta: no change this run, so the link effect can be measured first.
+- "physical therapy sterling heights" not ranking: no page change. Main levers are off-site (GBP, citations: Ali's tasks A1–A4).
+- No new pages and no new clinical claims, so nothing new for clinical review. The 4 reviewed pages that got non-clinical wording edits are listed in docs/clinical-review-queue.md.
+
+Measure next run: Dec 9 read (FCE service page vs Macomb ranking URL; "physical therapy sterling heights" first appearance); December core update start or completion; next Site Audit stays at ≤6 errors.
 
 ### 2026-11-26 — scheduled autopilot (Thanksgiving)
 
