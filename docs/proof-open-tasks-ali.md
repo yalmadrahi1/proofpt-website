@@ -28,9 +28,15 @@ Category: Physical therapy clinic
 | A8 | **Collect the live profile URLs** (GBP, Facebook, Instagram, LinkedIn, Healthgrades, Yelp) and send them to Yousef → Claude | Claude wires them into the site's `sameAs` schema so AI engines resolve Proof's verified identities | After A1–A4 | One-line hand-back |
 
 ## B. Clinical content — relay sign-offs back
-| # | Task | Target | Hand back |
+| # | Task | Target | Status |
 |---|---|---|---|
-| B1 | Get **Zubair / Justin** to review the **6 new DRAFT handouts** (P03 warning-signs, P08 shoulder, P09 hip, P10 after-surgery cards; H05 shoulder, H06 hip pamphlets) and confirm the exact wording | **Dec 5** | Send reviewer name + date per handout to Yousef → Claude. Then Claude stamps the dated "Reviewed by" byline and wires the downloads live. (The first 10 are already reviewed + live.) |
+| B1 | Zubair / Justin review the 6 DRAFT handouts (warning-signs, shoulder, hip, after-surgery cards; shoulder, hip pamphlets) | Dec 5 | **✅ DONE 2026-12-05** — both approved; bylines stamped and all 16 handouts live as downloads (PR #24). |
+
+## A (continued). Analytics / decision data — now blocking a ranking decision
+| # | Task | Why it matters | Target | Needs / notes |
+|---|---|---|---|---|
+| A9 | **Pull Google Search Console** (28-day, Sterling Heights) for the near-duplicate pages (Eastpointe/Roseville) and the 8 short condition pages | The Dec-1 post-core-update decision rule (`docs/core-update-compliance-2026-11.md` §4) needs GSC impressions/clicks; without it those pages stay frozen and the keep-vs-noindex call can't be made | **Dec 12** | GSC access. Send the per-page clicks/impressions/avg-position to Yousef → Claude, who applies the decision rule. |
+| A10 | Decide the **Semrush Local** paid slot (so A3/A4 citations can be pushed/monitored automatically instead of by hand) | Automates and audits NAP consistency across directories | Dec 12 | Owner cost decision; one Local Advanced slot is already used by another brand. |
 
 ## C. Watch (not Ali — handled by the autopilot)
 - The **Dec 1** post-core-update ranking re-check runs automatically; no action needed.
