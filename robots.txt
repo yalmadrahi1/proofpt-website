@@ -20,7 +20,11 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
-# Anthropic (Claude)
+# Anthropic (Claude) — search, live fetch, and training
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
 User-agent: ClaudeBot
 Allow: /
 User-agent: Claude-Web

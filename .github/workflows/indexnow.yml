@@ -1,0 +1,56 @@
+# Submits the sitemap's URLs to IndexNow (Bing, Yandex, and partners) after each
+# publish to main, and on demand. The key file b07d830ba7cc4597adcc13b563944dfb.txt
+# already lives at the site root (IndexNow verifies ownership by that file).
+# Runs post-merge (push), so it never gates pull requests; the required "verify"
+# check lives in ci.yml.
+name: indexnow
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - '**/*.html'
+  workflow_dispatch: {}
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          set -euo pipefail
+          KEY=b07d830ba7cc4597adcc13b563944dfb
+          HOST=www.proofphysicaltherapy.com
+          if [ ! -f sitemap.xml ]; then echo "no sitemap.xml; nothing to submit"; exit 0; fi
+          python3 - "$KEY" "$HOST" <<'PY'
+          import re, sys, json, urllib.request
+          key, host = sys.argv[1], sys.argv[2]
+          xml = open("sitemap.xml", encoding="utf-8").read()
+          urls = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml)
+          urls = [u for u in urls if u.startswith("https://" + host)]
+          if not urls:
+              print("no matching URLs found in sitemap; nothing to submit"); sys.exit(0)
+          payload = {
+              "host": host,
+              "key": key,
+              "keyLocation": f"https://{host}/{key}.txt",
+              "urlList": urls,
+          }
+          data = json.dumps(payload).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=data,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  print(f"IndexNow submitted {len(urls)} URLs -> HTTP {resp.status}")
+          except urllib.error.HTTPError as e:
+              # 200/202 are success; IndexNow returns 4xx on key/host issues — surface, don't fail the run
+              print(f"IndexNow HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}")
+          PY
