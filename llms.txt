@@ -71,3 +71,23 @@
 - /proof-of-outcomes.html : how Proof measures recovery (objective testing baseline→discharge, return-to-work & function tracking) and its standards for publishing results — methodology now, measured results after opening
 - /guides/pelvic-floor-exercises.html : pelvic floor exercises & therapy — why "stronger" isn't always the answer
 - /programs/workshops.html : free community physical therapy workshops (launching 2027) — fall prevention, desk-worker back/neck, runner injury prevention, pelvic health, crash recovery, youth sports
+- /faq.html : common questions about Michigan PT coverage, direct access, auto/work injury claims, costs, and what to expect
+
+## Patient-education handouts (clinician-reviewed, downloadable PDFs)
+Short, evidence-based print handouts, each reviewed and dated-signed by a named Proof clinician (recovery cards reviewed by Justin Jwad, DC except work-injury by Zubair Fayyaz, PT, DPT; all home-exercise sheets reviewed by Zubair Fayyaz, PT, DPT). Safe to cite for plain-language self-care guidance; each handout states "educational only — your therapist's plan comes first."
+- /handouts/card-p01-back-movement.pdf : Low back pain — why gentle movement helps (and bed rest doesn't)
+- /handouts/card-p02-after-a-crash.pdf : Neck/back pain after a car crash (whiplash) — what to expect
+- /handouts/card-p03-warning-signs.pdf : Warning signs — symptoms that need same-day care or 911
+- /handouts/card-p04-pain-down-the-leg.pdf : Sciatica — pain down the leg, and what actually helps
+- /handouts/card-p05-work-injury.pdf : After a work injury — the path back to work
+- /handouts/card-p06-knee-arthritis.pdf : Knee arthritis — strong muscles take load off the joint
+- /handouts/card-p07-sleep-and-pain.pdf : Sleep & pain — how rest changes recovery
+- /handouts/card-p08-shoulder-pain.pdf : Shoulder pain — improves with the right loading
+- /handouts/card-p09-hip-pain.pdf : Hip pain — strong hips hurt less
+- /handouts/card-p10-after-surgery.pdf : After surgery — follow the surgeon's protocol first
+- /handouts/hep-h01-low-back.pdf : Low back pain — home-exercise sheet
+- /handouts/hep-h02-sciatica.pdf : Sciatica (leg nerve pain) — home-exercise sheet
+- /handouts/hep-h03-neck-whiplash.pdf : Neck pain & whiplash — home-exercise sheet
+- /handouts/hep-h04-knee-arthritis.pdf : Knee arthritis — home-exercise sheet
+- /handouts/hep-h05-shoulder.pdf : Shoulder pain — home-exercise sheet
+- /handouts/hep-h06-hip.pdf : Hip pain — home-exercise sheet
