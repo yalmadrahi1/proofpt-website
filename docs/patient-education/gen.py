@@ -302,10 +302,15 @@ REVIEWED={
  "P05":"Zubair Fayyaz, PT, DPT",
  "H01":"Zubair Fayyaz, PT, DPT","H02":"Zubair Fayyaz, PT, DPT",
  "H03":"Zubair Fayyaz, PT, DPT","H04":"Zubair Fayyaz, PT, DPT",
+ # B1 batch — reviewed by both Zubair and Justin 2026-12-05 (relayed by Yousef); byline shows allocated reviewer of record
+ "P03":"Justin Jwad, DC","P08":"Justin Jwad, DC","P09":"Justin Jwad, DC",
+ "P10":"Zubair Fayyaz, PT, DPT","H05":"Zubair Fayyaz, PT, DPT","H06":"Zubair Fayyaz, PT, DPT",
 }
+REV_DATE={c:"November 28, 2026" for c in REVIEWED}
+for _c in ("P03","P08","P09","P10","H05","H06"): REV_DATE[_c]="December 5, 2026"
 for _a in CARDS+HEPS:
     if _a["code"] in REVIEWED:
-        _a["reviewed_by"]=REVIEWED[_a["code"]]; _a["reviewed_date"]="November 28, 2026"
+        _a["reviewed_by"]=REVIEWED[_a["code"]]; _a["reviewed_date"]=REV_DATE[_a["code"]]
 
 made=[]
 for c in CARDS: made.append(card(c))
