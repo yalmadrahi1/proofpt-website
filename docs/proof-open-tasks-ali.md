@@ -36,7 +36,7 @@ Category: Physical therapy clinic
 | # | Task | Why it matters | Target | Needs / notes |
 |---|---|---|---|---|
 | A9 | **Pull Google Search Console** (28-day, Sterling Heights) for the near-duplicate pages (Eastpointe/Roseville) and the 8 short condition pages | The Dec-1 post-core-update decision rule (`docs/core-update-compliance-2026-11.md` §4) needs GSC impressions/clicks; without it those pages stay frozen and the keep-vs-noindex call can't be made | **Dec 12** | GSC access. Send the per-page clicks/impressions/avg-position to Yousef → Claude, who applies the decision rule. |
-| A10 | Decide the **Semrush Local** paid slot (so A3/A4 citations can be pushed/monitored automatically instead of by hand) | Automates and audits NAP consistency across directories | Dec 12 | Owner cost decision; one Local Advanced slot is already used by another brand. |
+| A10 | **Activate the Semrush Local paid slot** (so A3/A4 citations can be pushed/monitored automatically instead of by hand) — **APPROVED by Yousef 2026-12-05** | Automates and audits NAP consistency across directories | Dec 12 | Add a second Local Advanced slot in Semrush billing (one is already used by another brand). This is the one manual billing step; once the slot is live, Claude configures the Proof Local campaign (NAP push + directory audit). |
 
 ## C. Watch (not Ali — handled by the autopilot)
 - The **Dec 1** post-core-update ranking re-check runs automatically; no action needed.
