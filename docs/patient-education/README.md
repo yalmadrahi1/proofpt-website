@@ -4,7 +4,7 @@ Created 2026-11-28. These are Proof-branded patient-education **print handouts**
 (see `docs/clinical-content-system-playbook.md`), re-centered for a pure PT practice: active care + same-scale
 measurement, not injections/procedures.
 
-**Status (2026-11-28): 10 reviewed + live as downloads; 6 new drafts pending.** Zubair Fayyaz, PT, DPT and Justin Jwad, DC approved the
+**Status (2026-12-05): all 16 reviewed + live as downloads.** Zubair Fayyaz, PT, DPT and Justin Jwad, DC approved the
 direction on Fri 2026-11-27, and reviewed the finals on 2026-11-28 (relayed by Yousef). Each asset carries its
 allocated reviewer's dated byline (cards → Justin, except work-injury → Zubair; all home-exercise pamphlets → Zubair).
 Dated the day the finals were produced — never back-dated. **Stored durably in this repo via the generator: run
@@ -36,12 +36,12 @@ pamphlets → Zubair Fayyaz, PT, DPT. A reviewed card shows a green "Reviewed by
 | H02 | Leg nerve pain (sciatica) — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ✅ 2026-11-28 | Am Fam Physician 2008; JOSPT LBP+leg 2021 |
 | H03 | Neck pain & whiplash — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ✅ 2026-11-28 | JOSPT neck CPG 2017; Spine 2007;32:618 |
 | H04 | Knee arthritis — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ✅ 2026-11-28 | ACR/AF OA 2019; Messier 2005 |
-| P03 | Warning signs — some symptoms can't wait | Education card (urgent) | Justin Jwad, DC | ☐ pending | NICE NG59 red flags; JOSPT red-flag screening |
-| P08 | Shoulder pain — improves with loading | Education card | Justin Jwad, DC | ☐ pending | JOSPT shoulder/RC CPG; Cochrane RC exercise |
-| P09 | Hip pain — strong hips hurt less | Education card | Justin Jwad, DC | ☐ pending | JOSPT hip CPG; ACR/AF OA 2019 |
-| P10 | After surgery — follow surgeon's protocol | Education card | Zubair Fayyaz, PT, DPT | ☐ pending | Procedure-specific protocols; JOSPT post-op CPG |
-| H05 | Shoulder pain — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ☐ pending | JOSPT shoulder/RC CPG |
-| H06 | Hip pain — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ☐ pending | JOSPT hip CPG; ACR/AF OA 2019 |
+| P03 | Warning signs — some symptoms can't wait | Education card (urgent) | Justin Jwad, DC | ✅ 2026-12-05 | NICE NG59 red flags; JOSPT red-flag screening |
+| P08 | Shoulder pain — improves with loading | Education card | Justin Jwad, DC | ✅ 2026-12-05 | JOSPT shoulder/RC CPG; Cochrane RC exercise |
+| P09 | Hip pain — strong hips hurt less | Education card | Justin Jwad, DC | ✅ 2026-12-05 | JOSPT hip CPG; ACR/AF OA 2019 |
+| P10 | After surgery — follow surgeon's protocol | Education card | Zubair Fayyaz, PT, DPT | ✅ 2026-12-05 | Procedure-specific protocols; JOSPT post-op CPG |
+| H05 | Shoulder pain — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ✅ 2026-12-05 | JOSPT shoulder/RC CPG |
+| H06 | Hip pain — try at home | Home-exercise pamphlet | Zubair Fayyaz, PT, DPT | ✅ 2026-12-05 | JOSPT hip CPG; ACR/AF OA 2019 |
 
 ## Reviewer checklist (per handout)
 - Clinical accuracy of the "plan," red flags, and dosage against current PT practice.
@@ -51,6 +51,7 @@ pamphlets → Zubair Fayyaz, PT, DPT. A reviewed card shows a green "Reviewed by
 - On sign-off: record reviewer + date here, then the download link can be wired to the matching page via the PR gate.
 
 ## Approvals
+- **2026-12-05 (relayed by Yousef): B1 batch** — P03, P08, P09, P10, H05, H06 reviewed and approved by **both** Zubair Fayyaz, PT, DPT and Justin Jwad, DC. Byline shows the allocated reviewer of record (Justin: P03/P08/P09; Zubair: P10/H05/H06). Stamped + wired as downloads on the shoulder, hip, and post-surgical pages; warning-signs card added to every condition handout block.
 - **2026-11-27 (Fri):** Direction/approach approved by Zubair Fayyaz, PT, DPT and Justin Jwad, DC (relayed by Yousef).
 - **2026-11-28 (relayed by Yousef):** finals reviewed and stamped by the allocated reviewer of record —
   - **Justin Jwad, DC:** P01 (low-back movement), P02 (whiplash), P04 (sciatica), P06 (knee), P07 (sleep).
