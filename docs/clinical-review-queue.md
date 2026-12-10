@@ -74,3 +74,11 @@ If a reviewer wants to re-confirm, the PR diff shows every sentence.
 | /conditions/elbow-wrist-hand-pain.html | "our computerized dynamometry" → "grip dynamometry" |
 | /conditions/work-injury.html | FAQ: "computerized strength and range-of-motion instrumentation" → "instrumented strength and range-of-motion testing" |
 | /services/work-injury-rehabilitation.html | link added to the FCE service page (no text change) |
+
+### 2026-12-10 (autopilot, non-clinical: tense and insurance wording only)
+
+| Page | Change |
+|---|---|
+| /services/functional-capacity-evaluation.html | three sentences moved to future tense ("FCE testing will be performed ..." from February 2027) |
+| /conditions/work-injury.html | FAQ: "We perform FCEs on-site" → "From opening in February 2027, we will perform FCEs on-site" |
+| /services/orthopedic-physical-therapy.html, occupational-therapy.html, chiropractic-care.html | "in-network with the major plans" → "in-network with the plans listed on our insurance page" |

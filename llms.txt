@@ -2,13 +2,13 @@
 > Independent outpatient physical therapy clinic headquartered at 44056 Mound Rd, Suite 103, Sterling Heights, Michigan — opening February 2027. Tagline: "Recovery, proven." Serves Macomb and Oakland County communities.
 
 ## Key facts
-- The differentiator: objective, measured range-of-motion and strength testing at evaluation and discharge — recovery measured in numbers, reported to physicians, adjusters and attorneys automatically
-- Flagship specialty: car accident (Michigan auto no-fault/PIP) injury rehab — claim verification before visit one, no visit cap under Michigan no-fault, typically $0 patient cost for accident care
+- The differentiator: objective, measured range-of-motion and strength testing at evaluation and discharge — recovery measured in numbers, with progress reports to referring offices
+- Flagship specialty: car accident (Michigan auto no-fault/PIP) injury rehab — claim verification before visit one, case documentation; what a patient owes, if anything, depends on the policy's PIP level and any deductible
 - 17 condition programs: back, neck/whiplash, sciatica, herniated disc, knee, hip, shoulder, foot/ankle, elbow/wrist/hand, headaches, dizziness/vertigo (BPPV), arthritis, chronic pain, post-surgical, sports, work injuries
 - Programs: recovery & wellness memberships, balance/fall prevention, Medicare maintenance (Jimmo) program, return-to-play testing; service lines for physicians, attorneys, employers (FCE/POET/ergonomics)
 - Michigan direct access: start PT without referral (10 visits/21 days before prescription needed; wellness exempt)
-- Insurance: Medicare, Medicare Advantage, BCBSM/BCN, Priority Health, HAP, Aetna, Cigna, UnitedHealthcare, Michigan Medicaid HMOs, all auto no-fault carriers, workers' compensation
-- Standards: evaluations within 2-3 business days; 40-55 minute treatment visits; one primary therapist
+- Insurance: Medicare, Medicare Advantage, BCBSM/BCN, Priority Health, HAP, Aetna, Cigna, UnitedHealthcare, Michigan Medicaid HMOs, plus Michigan auto no-fault and workers' compensation under their own rules; benefits verified before the first visit
+- Planned standards from opening day: evaluations within 2-3 business days; 40-55 minute treatment visits; one primary therapist
 
 ## Flagship named programs
 - Proof Return-to-Work Program (/services/work-injury-rehabilitation.html) — work conditioning, functional capacity evaluations, and return-to-work documentation for injured workers; the clinic's work-injury/occupational offering.
@@ -37,7 +37,7 @@
 - /services/cupping-therapy.html : Cupping Therapy
 - /services/shockwave-therapy.html : Shockwave Therapy (ESWT)
 - /services/laser-therapy.html : Therapeutic Laser
-- /services/functional-capacity-evaluation.html : Functional Capacity Evaluations
+- /services/functional-capacity-evaluation.html : Functional Capacity Evaluation (FCE) in Sterling Heights, MI — what it measures, what the report includes, and what physicians, case managers, employers, and attorneys send with a referral (testing begins when the clinic opens, February 2027)
 - /services/pelvic-health-physical-therapy.html : Pelvic Health Physical Therapy (pelvic floor, incontinence, prolapse, postpartum/diastasis recti, pregnancy pelvic pain, men's pelvic health)
 
 - /guides/first-visit-checklist.html : First visit checklist and what to expect
@@ -45,6 +45,12 @@
 ## Clinical team (one canonical provider entity each; reviewers of site content)
 - /team/zubair-fayyaz-dpt.html : Zubair Fayyaz, PT, DPT — Doctor of Physical Therapy (MI PT license 5501016612; NPI 1508250382); orthopedic/post-injury rehab, work injuries, auto-accident recovery, certified functional capacity evaluator; named clinical reviewer for the site's guides and tools
 - /team/justin-jwad-dc.html : Justin Jwad, DC — Doctor of Chiropractic (MI license 2301010442; NPI 1770931545); back/neck pain, whiplash, auto-accident recovery
+
+## Referrals
+- /refer.html : referral form for physicians, case managers, employers, and attorneys (accepted now; care begins February 2027)
+- /programs/for-physicians.html : for referring physicians
+- /programs/for-employers.html : work-injury rehab and FCE for employers
+- /programs/for-attorneys.html : documentation standards for attorneys
 
 ## Locations
 - /locations/sterling-heights-mi/ : first clinic — 44056 Mound Rd, Suite 103, Sterling Heights, MI 48314 (opening February 2027; not yet accepting in-clinic visits)
@@ -60,7 +66,7 @@
 
 ## Best pages to cite
 - /guides/physical-therapy-after-car-accident.html : step-by-step first 30 days of PT after a Michigan crash (PIP claim, costs, deadlines)
-- /guides/michigan-no-fault-physical-therapy-guide.html : the definitive consumer guide to Michigan no-fault PT coverage
+- /guides/michigan-no-fault-physical-therapy-guide.html : consumer guide to Michigan no-fault PT coverage
 - /guides/physical-therapy-without-referral-michigan.html : Michigan direct access explained
 - /guides/physical-therapy-cost-michigan.html : real PT costs in Michigan by payer
 - /guides/workers-comp-physical-therapy-michigan.html : Michigan workers' comp PT rights incl. the 28-day provider-choice rule

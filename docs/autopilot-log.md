@@ -13,6 +13,29 @@ Newest run first. Keep the last 20 runs.
 
 ## Runs
 
+### 2026-12-10 — scheduled autopilot
+
+**Google guidance checked (2026-12-10):** December 2026 core update is **announced, not started** as of the newest sources read (Masai Dec 7, Numinix Dec 8; SEJ and Search Engine Land coverage agrees); no start found by Dec 10. November core update completed Nov 24 (SER). No spam update in the window. Other reported items, secondary sources: Dec 1 Search Central post on visibility in AI search; Dec 1 Search Console added clicks/CTR to its generative-AI reports. **Gap:** the official Status Dashboard and documentation changelog could not be opened this run (fetch permission not answered). Impact: accuracy and technical fixes only, no broad rewrites. Search Console, GA4, GBP: not accessible (unchanged).
+
+**Dec 1 re-check:** still **no decision recorded** (needs Search Console, Ali task A9, due Dec 12). Eastpointe/Roseville + 8 short condition pages left alone.
+
+**Data used:** Semrush units left **1,390** (below the 5,000 floor) → Semrush skipped after one call (tracking_campaign_dates, 100 units; a Dec 9 read exists but was not pulled). Newest usable read: Dec 2 (8 days old), from the previous entry. Project docs not reachable (no Projects tool). Repo audit used for the rest.
+
+**PR:** branch autopilot/2026-12-10-run.
+
+1. **llms.txt: never-allowed claims removed** ("no visit cap", "typically $0", "all auto no-fault carriers"; also "definitive", "automatically", and access standards stated as current). Referral section and a fuller FCE line added. Baseline: 3 banned claims served to answer engines (ci_static read only .html). Acceptance: 0.
+2. **Wording that implied Proof is open, corrected:** home + es "Need care today? Call" → Proof isn't open, see a doctor or an open clinic, 911 in an emergency; programs/ "Your patients, seen this week"; for-attorneys "Attorneys send clients here"; direct-access guide scheduling standard; FCE service page, conditions/work-injury FAQ and FCE Prep Builder tense. "Same-week evaluations / no-fault specialists" removed from home, es and about metas/schema.
+3. **FCE referrer pages:** for-employers and for-attorneys titles, H1s and metas now name FCE; FCE links added on for-employers, for-attorneys, for-physicians. Removed an unsupported outcome claim ("Work injuries resolved faster ... prevented before they're recordable"). Baseline (Dec 2, est.): FCE terms rank via the Macomb page (#1, #8), service page not in the top 100. Follow-up: Dec 16 read, then Jan 7.
+4. **Clinic page:** links to the Utica and Macomb Township pages and the areas hub. Baseline: "physical therapy sterling heights" not in the top 100 (Dec 2). Follow-up Jan 7.
+5. **"in-network with the major plans" → "the plans listed on our insurance page"** (10 city pages, 3 service pages; frozen Eastpointe/Roseville not touched, so they still carry the old phrase).
+6. **Test:** ci_static now applies the banned-claim list to llms.txt and adds the three open-now phrases (verified it fails on the old llms.txt and programs/index.html).
+
+Skipped / held: no new pages; no new clinical claims (awareness rows only in the review queue). Post-offer testing legality wording on for-employers left as is.
+
+**Decisions / access needed:** (a) Semrush units need a top-up or reset before the next run; (b) GSC pull (A9); (c) confirm the in-network list is actually contracted before opening, since pages state it in the present tense; (d) still open: does the "no visit cap" ban cover the accurate no-fault wording?
+
+Measure next run: Dec 9/16 read (FCE ranking URL; first "physical therapy sterling heights" appearance); core-update start.
+
 ### 2026-12-03 — scheduled autopilot
 
 **Google guidance checked (2026-12-03):** The **December 2026 core update** was preannounced on the Search Status Dashboard on Nov 24 ("scheduled to be released in December 2026"; focus: longer/complex questions and personalization). A Google spokesperson told SER "not imminent". No rollout start found as of Dec 3 (SER Nov 24, SEJ Nov 24). The ranking-incident history page could not be fetched this run (permission timeout), so that gap is flagged. November 2026 core update: completed ≈Nov 24. Impact: avoid broad content rewrites until the December update completes plus one full week; technical and accuracy fixes only. Search Console, GA4, GBP and the generative-AI setting are not accessible to this session (owner-gated, unchanged gap).

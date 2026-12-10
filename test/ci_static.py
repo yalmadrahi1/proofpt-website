@@ -57,6 +57,12 @@ def schema_problems(rel, node):
         schema_problems(rel, v)
 
 
+# Claims the autopilot policy never allows, plus wording that implies care is available before opening.
+BANNED = re.compile(r"(?:typically|usually|often) \$0|nothing out of pocket|owe nothing|usually nothing|"
+                    r"little (?:to|or) no (?:out-of-pocket|cost)|computeri[sz]ed|"
+                    r"all major plans|all (?:auto )?(?:no-fault )?carriers|\bno visit cap\b|a menudo \$0|computarizad|"
+                    r"need care today|necesita atención hoy|patients, seen this week", re.I)
+
 pages = 0
 for dirpath, dirs, files in os.walk(root):
     dirs[:] = [d for d in dirs if d not in ("node_modules", "test", ".git", ".github")]
@@ -82,9 +88,7 @@ for dirpath, dirs, files in os.walk(root):
         if re.search(r"bookable now", html, re.I):
             problems.append(f"{rel}: claims bookable now (Proof opens Feb 2027)")
         # Claims the autopilot policy never allows (cost promises, "computerized testing", carrier sweeps).
-        banned = re.search(r"(?:typically|usually|often) \$0|nothing out of pocket|owe nothing|usually nothing|"
-                           r"little (?:to|or) no (?:out-of-pocket|cost)|computeri[sz]ed|"
-                           r"all major plans|all carriers|\bno visit cap\b|a menudo \$0|computarizad", html, re.I)
+        banned = BANNED.search(html)
         if banned:
             problems.append(f"{rel}: banned claim '{banned.group(0)}'")
         if re.search(r"DEMO-|Staging build", html):
@@ -97,6 +101,12 @@ for dirpath, dirs, files in os.walk(root):
                 href = "/" + os.path.normpath(os.path.join(os.path.dirname(rel), href)).lstrip("./")
             if not exists(href):
                 problems.append(f"{rel}: broken internal link {href}")
+
+# llms.txt states the same facts to answer engines, so the never-allowed claims apply to it too (added Dec 10, 2026).
+lp = os.path.join(root, "llms.txt")
+if os.path.exists(lp):
+    for m in BANNED.finditer(open(lp, encoding="utf-8").read()):
+        problems.append(f"llms.txt: banned claim '{m.group(0)}'")
 
 print(f"pages checked: {pages}; problems: {len(problems)}")
 for p in sorted(set(problems))[:200]:
