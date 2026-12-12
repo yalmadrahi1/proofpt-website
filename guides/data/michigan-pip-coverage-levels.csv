@@ -1,0 +1,7 @@
+level,medical_limit,eligibility,source
+Unlimited,No dollar cap,"Available to any driver; applies by default if no level is selected",MCL 500.3107c / Michigan DIFS
+"$500,000",Up to $500000,"Available to any driver",MCL 500.3107c / Michigan DIFS
+"$250,000",Up to $250000,"Available to any driver",MCL 500.3107c / Michigan DIFS
+"$250,000 with exclusions",Up to $250000,"A named insured with non-Medicare health coverage that covers auto-accident injuries may exclude themselves and qualifying household members from PIP medical",MCL 500.3107c / Michigan DIFS
+"$50,000",Up to $50000,"Available if the named insured is enrolled in Medicaid; household members must have other auto policy, Medicaid, or health insurance covering auto-accident injuries",MCL 500.3107c / Michigan DIFS
+PIP medical opt-out,No PIP medical coverage,"Available if the named insured has Medicare Parts A and B; household members must have other auto policy or health insurance covering auto-accident injuries",MCL 500.3107c / Michigan DIFS
