@@ -40,6 +40,7 @@
 - /services/functional-capacity-evaluation.html : Functional Capacity Evaluation (FCE) in Sterling Heights, MI — what it measures, what the report includes, and what physicians, case managers, employers, and attorneys send with a referral (testing begins when the clinic opens, February 2027)
 - /services/pelvic-health-physical-therapy.html : Pelvic Health Physical Therapy (pelvic floor, incontinence, prolapse, postpartum/diastasis recti, pregnancy pelvic pain, men's pelvic health)
 
+- /guides/michigan-no-fault-pip-coverage-levels.html : Michigan no-fault PIP medical coverage levels since the 2020 reform — the six choices (unlimited, $500K, $250K, $250K with exclusions, $50K for Medicaid enrollees, Medicare opt-out) with the limit and eligibility for each, what the level means for injury care, and how it affects PT after a crash. Compiled from MCL 500.3107c and Michigan DIFS; includes a CSV reference.
 - /guides/fce-physical-demand-levels-michigan.html : Physical demand levels an FCE measures against — the five federal strength levels (sedentary, light, medium, heavy, very heavy) with lifting limits from 20 CFR 404.1567 and DOL frequency definitions, plus how Michigan workers'-comp, no-fault, and disability claims use the result; includes a CSV reference download. Compiled from federal sources; clinical review pending.
 - /guides/first-visit-checklist.html : First visit checklist and what to expect
 
