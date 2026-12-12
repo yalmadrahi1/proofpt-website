@@ -1,0 +1,9 @@
+level,lift_at_a_time_occasional_lb,frequent_lift_lb,summary,source
+Sedentary,10,negligible,"Lifting no more than 10 lb at a time; occasionally lifting or carrying small items such as files or small tools; mostly sitting, with occasional standing or walking",20 CFR 404.1567(a)
+Light,20,10,"Lifting no more than 20 lb at a time with frequent lifting or carrying of objects up to 10 lb; may instead involve significant walking or standing, or sitting with push/pull of arm or leg controls",20 CFR 404.1567(b)
+Medium,50,25,"Lifting no more than 50 lb at a time with frequent lifting or carrying of objects up to 25 lb",20 CFR 404.1567(c)
+Heavy,100,50,"Lifting no more than 100 lb at a time with frequent lifting or carrying of objects up to 50 lb",20 CFR 404.1567(d)
+Very Heavy,more than 100,50 or more,"Lifting objects weighing more than 100 lb at a time with frequent lifting or carrying of objects weighing 50 lb or more",20 CFR 404.1567(e)
+Occasional (frequency),,,"An activity or condition exists up to one-third of the workday",US DOL Dictionary of Occupational Titles Appendix C
+Frequent (frequency),,,"An activity or condition exists from one-third to two-thirds of the workday",US DOL Dictionary of Occupational Titles Appendix C
+Constant (frequency),,,"An activity or condition exists two-thirds or more of the workday",US DOL Dictionary of Occupational Titles Appendix C
