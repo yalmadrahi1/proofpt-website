@@ -83,13 +83,13 @@ If a reviewer wants to re-confirm, the PR diff shows every sentence.
 | /conditions/work-injury.html | FAQ: "We perform FCEs on-site" → "From opening in February 2027, we will perform FCEs on-site" |
 | /services/orthopedic-physical-therapy.html, occupational-therapy.html, chiropractic-care.html | "in-network with the major plans" → "in-network with the plans listed on our insurance page" |
 
-## PENDING clinical review — new asset awaiting sign-off (do NOT stamp a byline until approved)
+## Clinical review — RESOLVED 2026-12-12 (approved, byline stamped)
 
-**2026-12-12 — new FCE reference page published WITHOUT a reviewer byline.** It carries an honest "clinical review pending" note in its byline and About box, and `accountablePerson` site-wide oversight only. **A `reviewedBy` / "Reviewed by Zubair Fayyaz, PT, DPT — <date>" byline must NOT be added until Zubair actually reviews it.** When he approves, add the dated byline + `reviewedBy`/`lastReviewed` schema (on the WebPage node, per ci_static) and move the row up into an approved section.
+**2026-12-12 — the FCE reference page was published without a byline, then approved the same day.** Yousef confirmed with Zubair, who approved his reviews on 2026-12-12. The dated reviewer byline ("Reviewed by Zubair Fayyaz, PT, DPT — December 12, 2026") plus `reviewedBy` + `lastReviewed` (on the WebPage node, per ci_static) were added and shipped. The date is the real review date (today), not back-dated.
 
 | # | Page | Title | Reviewer of record | Status |
 |---|---|---|---|---|
-| 1 | /guides/fce-physical-demand-levels-michigan.html | Physical Demand Levels: What an FCE Measures You Against | Zubair Fayyaz, PT, DPT (PT scope — FCE) | **PENDING — published without byline** |
+| 1 | /guides/fce-physical-demand-levels-michigan.html | Physical Demand Levels: What an FCE Measures You Against | Zubair Fayyaz, PT, DPT (PT scope — FCE) | **✅ APPROVED & stamped 2026-12-12** |
 
 **What Zubair is being asked to confirm (packet):**
 1. **Factual spine (verifiable, not a new clinical claim):** the five strength levels and lifting thresholds are quoted from **20 CFR §404.1567** (SSA); the occasional/frequent/constant frequency bands from the **DOL Dictionary of Occupational Titles, Appendix C**. CSV at `/guides/data/physical-demand-levels.csv` mirrors these with per-row citations.
