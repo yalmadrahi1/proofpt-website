@@ -4,7 +4,7 @@ Newest run first. Keep the last 20 runs.
 
 ## Waiting for the clinical reviewer
 
-- **2026-12-12 — /guides/fce-physical-demand-levels-michigan.html** (PR #33, published without a byline). Awaiting Zubair Fayyaz, PT, DPT sign-off before a dated `reviewedBy` byline is added. Packet in docs/clinical-review-queue.md ("PENDING clinical review").
+- (none) — /guides/fce-physical-demand-levels-michigan.html was approved by Zubair Fayyaz, PT, DPT on 2026-12-12 (relayed by Yousef); dated byline + reviewedBy/lastReviewed schema stamped and shipped same day.
 
 ## Approved
 
