@@ -4,7 +4,7 @@ Newest run first. Keep the last 20 runs.
 
 ## Waiting for the clinical reviewer
 
-(none)
+- **2026-12-12 — /guides/fce-physical-demand-levels-michigan.html** (PR #33, published without a byline). Awaiting Zubair Fayyaz, PT, DPT sign-off before a dated `reviewedBy` byline is added. Packet in docs/clinical-review-queue.md ("PENDING clinical review").
 
 ## Approved
 
@@ -12,6 +12,22 @@ Newest run first. Keep the last 20 runs.
 - **2026-12-03 — FCE service page reviewed-by byline (PR #23).** /services/functional-capacity-evaluation.html stamped "Reviewed by Zubair Fayyaz, PT, DPT on November 25, 2026" + `accountablePerson`/`reviewedBy`/`lastReviewed` schema, from the recorded 2026-11-25 approval; the rank-experiment freeze lifted with the Dec 2 read.
 
 ## Runs
+
+### 2026-12-12 — growth mandate (interactive)
+
+**CORRECTION to the 2026-12-10 entry:** that run recorded the **December 2026 core update** as "announced, not started," based on third-party trackers because the official dashboard could not be fetched that run. That was **wrong.** The **official Google Search Status Dashboard** shows the December 2026 core update **started Nov 24, 2026 and was still rolling on Dec 12** (impacts "Ranking"). Trackers lagged the dashboard. Lesson reinforced: verify update status from status.search.google.com, not trackers.
+
+**Baseline verified with real evidence (not the Semrush estimate):** Google Search Console, last 3 months — **31 clicks / 14.9K impressions / avg position 51.4.** Impressions are dominated by high-volume non-brand local terms ("physical therapy warren mi" 238 impr / 0 clicks, Warren variants ~1,060 impr; "physical therapy sterling heights mi" 158/0) where Proof ranks ~position 50; clicks are tiny and branded. Top page by both clicks and impressions: guides/physical-therapy-cost-michigan.html (6 clicks / 1,184 impr). **The Semrush visibility swing is those high-impression terms wobbling in rank during the active core update** — not a penalty, not a technical fault. Corrected diagnosis: claude/proof-visibility-decline-diagnosis-2026-12-12.md.
+
+**Shipped (additive, core-update-safe — PR #33, merged, live, Pages deploy success):**
+- New asset guides/fce-physical-demand-levels-michigan.html + guides/data/physical-demand-levels.csv — the five federal physical-demand levels from 20 CFR §404.1567 + DOL frequency defs, Michigan workers'-comp/no-fault/SSDI usage, Dataset + FAQ schema. Modeled on the top GSC earner (cost-michigan guide).
+- 6 inbound internal links (FCE service page, guides index, return-to-work-FCE guide, for-employers/-attorneys/-physicians); sitemap +1 (164 URLs); llms.txt page map.
+- Clinical-review integrity: no reviewer byline claimed; "clinical review pending"; routed to the review queue for Zubair.
+- Validation: ci_static 165 pages / 0 problems; npm test pass; live render verified.
+
+**Held (deliberately, during active rollout):** thin-page (A9) noindex/consolidate for Eastpointe/Roseville + 8 short condition pages — all low-impression in GSC — deferred until the core update completes, then apply a data-led rule.
+
+**Next measurement:** ~Dec 16 weekly Semrush read (scheduled task set) + a GSC re-pull after the core update finishes.
 
 ### 2026-12-10 — scheduled autopilot
 
