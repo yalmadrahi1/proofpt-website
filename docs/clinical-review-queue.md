@@ -82,3 +82,19 @@ If a reviewer wants to re-confirm, the PR diff shows every sentence.
 | /services/functional-capacity-evaluation.html | three sentences moved to future tense ("FCE testing will be performed ..." from February 2027) |
 | /conditions/work-injury.html | FAQ: "We perform FCEs on-site" → "From opening in February 2027, we will perform FCEs on-site" |
 | /services/orthopedic-physical-therapy.html, occupational-therapy.html, chiropractic-care.html | "in-network with the major plans" → "in-network with the plans listed on our insurance page" |
+
+## PENDING clinical review — new asset awaiting sign-off (do NOT stamp a byline until approved)
+
+**2026-12-12 — new FCE reference page published WITHOUT a reviewer byline.** It carries an honest "clinical review pending" note in its byline and About box, and `accountablePerson` site-wide oversight only. **A `reviewedBy` / "Reviewed by Zubair Fayyaz, PT, DPT — <date>" byline must NOT be added until Zubair actually reviews it.** When he approves, add the dated byline + `reviewedBy`/`lastReviewed` schema (on the WebPage node, per ci_static) and move the row up into an approved section.
+
+| # | Page | Title | Reviewer of record | Status |
+|---|---|---|---|---|
+| 1 | /guides/fce-physical-demand-levels-michigan.html | Physical Demand Levels: What an FCE Measures You Against | Zubair Fayyaz, PT, DPT (PT scope — FCE) | **PENDING — published without byline** |
+
+**What Zubair is being asked to confirm (packet):**
+1. **Factual spine (verifiable, not a new clinical claim):** the five strength levels and lifting thresholds are quoted from **20 CFR §404.1567** (SSA); the occasional/frequent/constant frequency bands from the **DOL Dictionary of Occupational Titles, Appendix C**. CSV at `/guides/data/physical-demand-levels.csv` mirrors these with per-row citations.
+2. **Clinical framing to confirm:** the "What an FCE measures beyond lifting" list (lifting at floor/waist/overhead, push/pull, positional tolerance, hand use, consistency of effort) and the "one structured input, not a stand-alone ruling" caveat — this language mirrors the already-approved FCE **service page** and **return-to-work-after-injury-fce** guide, but Zubair should confirm it reads correctly for this page.
+3. **The "medium duty" callout:** "A worker who can lift 40 lb once but only 20 lb repeatedly is not 'medium duty' … the level is set by what can be sustained." Confirm this is an accurate characterization of FCE methodology.
+4. **Michigan-usage section:** workers'-comp / no-fault / SSDI / employer job-matching framing is written as general information with an explicit "not medical or legal advice, does not decide any claim" disclaimer. Confirm nothing overstates what an FCE result decides.
+
+No new clinical interpretation was introduced beyond what prior reviewed pages already state; the sign-off is to authorize the dated reviewer byline.
