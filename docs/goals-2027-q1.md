@@ -21,4 +21,4 @@ Baselines: Search Console about Dec 10, 2026 (31 clicks, 14.9K impressions, aver
 
 ## Decisions waiting for Yousef
 
-- Semrush Local slot for Proof (task A10, approved Dec 5): still not added. Since Dec 13 Proof is third in Yousef's spending order, so confirm whether to add it now or after the opening.
+- Decided Dec 13, 2026: add the Semrush Local slot for Proof (task A10) after the February opening, not before. Until then Ali does the tier 1 and tier 2 citations by hand.
