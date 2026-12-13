@@ -8,6 +8,10 @@ Proof Physical Therapy is a pre-opening outpatient PT clinic in Sterling Heights
 Clinical oversight on the site: Zubair Fayyaz, PT, DPT (the "Clinical oversight" line and accountablePerson schema added
 in commit 9d958bd). Phone (586) 800-8488.
 
+## Goals (Dec 13, 2026)
+
+Dated growth goals P1 to P10 are in docs/goals-2027-q1.md. Read them every run, pick work that moves the goal furthest behind its date, and report the goal table on the first run of each month. Hands-on tasks go to Ali (docs/proof-open-tasks-ali.md); decisions go to Yousef.
+
 ## Pre-approved: the autopilot may merge these once all checks pass
 
 - Titles, meta descriptions and intros aimed at queries the data shows, kept accurate, one primary page per query
