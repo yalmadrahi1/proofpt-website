@@ -64,6 +64,7 @@ BANNED = re.compile(r"(?:typically|usually|often) \$0|nothing out of pocket|owe 
                     r"need care today|necesita atención hoy|patients, seen this week", re.I)
 
 pages = 0
+titles = {}
 for dirpath, dirs, files in os.walk(root):
     dirs[:] = [d for d in dirs if d not in ("node_modules", "test", ".git", ".github")]
     for name in files:
@@ -78,6 +79,14 @@ for dirpath, dirs, files in os.walk(root):
                 problems.append(f"{rel}: missing <title>")
             if "<h1" not in html:
                 problems.append(f"{rel}: missing <h1>")
+            t = re.search(r"<title>([^<]+)</title>", html)
+            if t:
+                titles.setdefault(t.group(1).strip(), []).append(rel)
+        # Every English page with the pre-launch bar links the Spanish home (Site Audit, Dec 17, 2026: /es/ had one internal link).
+        # Eastpointe/Roseville are frozen until the core-update decision (docs/autopilot-policy.md), so they are exempt for now.
+        frozen = rel.replace(os.sep, "/") in ("areas-served/eastpointe-mi/index.html", "areas-served/roseville-mi/index.html")
+        if 'class="prelaunch"' in html and not frozen and not rel.startswith("es" + os.sep) and 'hreflang="es"' not in html.split('class="prelaunch"', 1)[1][:600]:
+            problems.append(f"{rel}: pre-launch bar missing the Español link")
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             try:
                 json.loads(block)
@@ -101,6 +110,10 @@ for dirpath, dirs, files in os.walk(root):
                 href = "/" + os.path.normpath(os.path.join(os.path.dirname(rel), href)).lstrip("./")
             if not exists(href):
                 problems.append(f"{rel}: broken internal link {href}")
+
+for t, rels in titles.items():
+    if len(rels) > 1:
+        problems.append(f"duplicate <title> '{t}' on {', '.join(sorted(rels))}")
 
 # llms.txt states the same facts to answer engines, so the never-allowed claims apply to it too (added Dec 10, 2026).
 lp = os.path.join(root, "llms.txt")
