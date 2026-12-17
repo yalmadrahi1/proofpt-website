@@ -83,6 +83,15 @@ If a reviewer wants to re-confirm, the PR diff shows every sentence.
 | /conditions/work-injury.html | FAQ: "We perform FCEs on-site" → "From opening in February 2027, we will perform FCEs on-site" |
 | /services/orthopedic-physical-therapy.html, occupational-therapy.html, chiropractic-care.html | "in-network with the major plans" → "in-network with the plans listed on our insurance page" |
 
+### 2026-12-17 (autopilot, non-clinical: link text and header link only)
+
+No clinical statement changed; no new review needed.
+
+| Page | Change |
+|---|---|
+| all reviewed condition/service pages | "Español" link added to the pre-launch bar (site header) |
+| /services/functional-capacity-evaluation.html | no change; it now receives "Functional Capacity Evaluation in Sterling Heights" anchors from home, clinic and Macomb pages |
+
 ## Clinical review — RESOLVED 2026-12-12 (approved, byline stamped)
 
 **2026-12-12 — the FCE reference page was published without a byline, then approved the same day.** Yousef confirmed with Zubair, who approved his reviews on 2026-12-12. The dated reviewer byline ("Reviewed by Zubair Fayyaz, PT, DPT — December 12, 2026") plus `reviewedBy` + `lastReviewed` (on the WebPage node, per ci_static) were added and shipped. The date is the real review date (today), not back-dated.
