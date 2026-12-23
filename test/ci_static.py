@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+from html import unescape
 from urllib.parse import urlparse, unquote
 
 root = sys.argv[1] if len(sys.argv) > 1 else "."
@@ -82,6 +83,15 @@ for dirpath, dirs, files in os.walk(root):
             t = re.search(r"<title>([^<]+)</title>", html)
             if t:
                 titles.setdefault(t.group(1).strip(), []).append(rel)
+                # Semrush flags titles over 70 characters (added Dec 23, 2026).
+                if len(unescape(t.group(1).strip())) > 70:
+                    problems.append(f"{rel}: title over 70 characters")
+        # Fonts are served from /assets/fonts: a stylesheet on another host blocks first paint (Core Web Vitals, Dec 23, 2026).
+        if "fonts.googleapis.com" in html:
+            problems.append(f"{rel}: Google Fonts stylesheet (use /assets/fonts)")
+        # Google requires a rating or review on app markup, which Proof does not have: tools are marked up as a WebPage.
+        if '"WebApplication"' in html or '"SoftwareApplication"' in html:
+            problems.append(f"{rel}: app markup without a rating or review")
         # Every English page with the pre-launch bar links the Spanish home (Site Audit, Dec 17, 2026: /es/ had one internal link).
         # Eastpointe/Roseville are frozen until the core-update decision (docs/autopilot-policy.md), so they are exempt for now.
         frozen = rel.replace(os.sep, "/") in ("areas-served/eastpointe-mi/index.html", "areas-served/roseville-mi/index.html")

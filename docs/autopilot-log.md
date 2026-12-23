@@ -13,6 +13,14 @@ Newest run first. Keep the last 20 runs.
 
 ## Runs
 
+### 2026-12-23 (Yousef in chat): speed, titles, tool markup
+
+- Evidence: Semrush overview (Yousef's screenshot) showed Core Web Vitals 0%; connector crawl of Dec 23: 6 errors (WebApplication markup), 15 warnings (8 long titles, 7 low text/HTML), 23 notices.
+- Fonts served from /assets/fonts (was a render-blocking Google Fonts stylesheet on all 167 pages), with metric-matched fallbacks; home photo served as WebP (18 to 36 KB, was 128 KB JPEG).
+- 22 titles over 70 characters shortened, same meaning. Six tools marked up as WebPage: app markup needs a rating or review, and Proof has none.
+- Local Lighthouse, mobile, after: LCP 1.4 to 1.8 s, TBT 0 to 160 ms, CLS 0 on 6 pages (analytics could not load in the test).
+- No clinical text changed. New CI checks for all three.
+
 ### 2026-12-17 — scheduled autopilot
 
 **Google guidance checked (2026-12-17):** Search Central changelog (developers.google.com/search/updates) read directly: Dec 2 "Consolidated the AI features documentation into the AI optimization guide", Dec 1 "tips for using new generative AI reporting in Search Console", Nov 24 "generative AI controls and attribution" + "ranking section"; nothing specific to local or health sites; no structured-data change affecting this site. **December 2026 spam update:** started Dec 8, complete Dec 9 (SER, quoting Google's status post). **December 2026 core update:** still rolling — SER headline Dec 16 "Began Rolling Out Two Weeks Ago" (the Dec 12 entry read the official dashboard as started Nov 24; either way it had not completed by Dec 16). **January 2027 core update preannounced** Dec 16 (SER headline: freshness, longer complex queries). **Gap:** the official status-dashboard incident pages for the Dec core/spam updates and the two SER articles could not be opened this run (fetch permission not answered); status taken from headlines and the Dec 12 dashboard read. Impact: still no broad rewrites, no index removals; internal links, navigation and technical work only. Search Console, GA4, GBP, the generative-AI setting: not accessible (unchanged).
