@@ -13,6 +13,28 @@ Newest run first. Keep the last 20 runs.
 
 ## Runs
 
+### 2026-12-24 — scheduled autopilot
+
+**Google guidance checked (2026-12-24):** **December 2026 core update: completed Dec 18, 2026** (launched Dec 2, 16-day rollout; Google quote "The rollout was complete as of December 18, 2026", via Search Engine Roundtable Dec 18 and Marketing4eCommerce Dec 18). This corrects the Dec 17 entry's "started Nov 24" reading. The official status dashboard (stored copy, last updated Dec 23 18:39 PST) lists **"January 2027 core update" as Active, start Dec 16 2026 10:00 PST**, impacting Ranking, with no end time. Treated as rolling. **Gap:** the official incident page for the Dec 2026 update and the Search Central changelog (developers.google.com/search/updates) could not be opened (fetch permission not answered), so no new documentation entries were checked this run. Impact on Proof: no title/meta/body rewrites, no index removals. Technical accuracy fixes only. Core-update impact analysis: the earliest full post-completion week is Dec 19–25, so the comparison can run from Dec 26 at the earliest. It needs Search Console, and the January update (if it is rolling) will overlap it. Search Console, GA4, GBP and the generative-AI setting: not accessible from this session (unchanged).
+
+**Dec 1 re-check:** still no decision recorded. Eastpointe/Roseville and the 8 short condition pages were left untouched, including this run's markup fix (see skipped).
+
+**Data used:** Semrush connector, tracking_campaign_dates only (100 units). **api_units_left 1,150**, under the 5,000 floor, so all other Semrush calls were skipped (no visibility, positions or Site Audit). The campaign shows dates through Dec 25. The weekly-rank, new-baseline and semrush-monthly project docs could not be reached (no Projects tool in this session). Newest per-keyword data: Dec 16 (in the Dec 17 entry, 8 days old). Newest crawl: Dec 23 (Dec 23 entry). Repo audit was used for the rest: 167 pages, 166 sitemap URLs (404 excluded), no indexable page missing from the sitemap, no broken internal links.
+
+**PR #44** (branch autopilot/2026-12-24-run). Pre-approved scope: structured data, llms.txt accuracy and tests. No clinical text changed.
+
+1. **Planned hours no longer marked up as current hours (14 pages).** Every page shows "planned hours Mon–Fri 7a–7p, Sat 8a–1p (final hours published before opening)". The MedicalClinic JSON-LD stated those hours as current `openingHoursSpecification`, with no qualifier. That broke the rules that markup must match visible content and that the site must never imply Proof is open. The property was removed from markup. The visible planned hours stay. Re-add it with the confirmed hours at opening. Files: index.html, es/index.html, locations/sterling-heights-mi/index.html, services/post-surgical-rehabilitation.html, areas-served/{center-line, clinton-township, fraser, harrison-township, macomb-township, madison-heights, shelby-township, troy, utica, warren}-mi/index.html. Baseline: 16 pages had current-hours markup. Acceptance: 0 non-frozen pages, enforced by CI, and the Rich Results test shows MedicalClinic still valid (address and telephone kept). Follow-up: the opening-window run (final hours) and the Jan 7 read.
+2. **llms.txt clinic line:** "first clinic" → "Proof's one clinic" (this matches the clinic page), and the planned-hours qualifier was added.
+3. **Test:** ci_static now fails on `openingHoursSpecification` without `validFrom` on non-frozen pages. Verified: it fails on the old pages and passes now.
+
+**Flagged for the clinical reviewer, no change made:** the FCE service page section "Insurance considerations" says skilled PT is a standard benefit under Medicare, commercial plans, no-fault and workers' comp. FCEs are commonly paid by the referring payer, employer or attorney rather than a health plan. Zubair should confirm or rewrite (row added to docs/clinical-review-queue.md).
+
+**Skipped, and why:** Eastpointe/Roseville still carry the current-hours markup (frozen until the Dec 1 decision, and exempt in the test). No title/meta/body changes while a core update is listed as active. No new pages. No Semrush pulls (units). Sitemap lastmod was not changed (the markup-only change is not a meaningful content change). The open Dec 17 items are unchanged: FCE service page vs home for "functional capacity evaluation sterling heights", and the clinic page vs Macomb page for "physical therapy sterling heights".
+
+**Decisions/access needed:** Semrush units (1,150 left) need a top-up or the monthly reset before the next per-keyword read. A Search Console pull from Dec 26 or later for the Dec 1 decision rule (Ali, A9).
+
+**Measure next run:** the ranking URL for the two P1/P3 queries (newest weekly rank doc); the January 2027 core update status on the official dashboard; Site Audit errors after the next Friday crawl (expect no new markup errors).
+
 ### 2026-12-23 (Yousef in chat): speed, titles, tool markup
 
 - Evidence: Semrush overview (Yousef's screenshot) showed Core Web Vitals 0%; connector crawl of Dec 23: 6 errors (WebApplication markup), 15 warnings (8 long titles, 7 low text/HTML), 23 notices.
