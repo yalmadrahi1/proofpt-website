@@ -104,6 +104,10 @@ for dirpath, dirs, files in os.walk(root):
                 problems.append(f"{rel}: invalid JSON-LD ({e})")
                 continue
             schema_problems(rel, json.loads(block))
+            # Added Dec 24, 2026: until final hours are confirmed at opening, the pages show "planned hours";
+            # markup must not state them as current hours (no openingHoursSpecification without validFrom).
+            if '"openingHoursSpecification"' in block and '"validFrom"' not in block and not frozen:
+                problems.append(f"{rel}: openingHoursSpecification states planned hours as current (Proof opens Feb 2027)")
         if re.search(r"bookable now", html, re.I):
             problems.append(f"{rel}: claims bookable now (Proof opens Feb 2027)")
         # Claims the autopilot policy never allows (cost promises, "computerized testing", carrier sweeps).

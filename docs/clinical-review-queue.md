@@ -92,6 +92,14 @@ No clinical statement changed; no new review needed.
 | all reviewed condition/service pages | "Español" link added to the pre-launch bar (site header) |
 | /services/functional-capacity-evaluation.html | no change; it now receives "Functional Capacity Evaluation in Sterling Heights" anchors from home, clinic and Macomb pages |
 
+### 2026-12-24 (autopilot): flagged for review, no change made
+
+| Page | Title | Exact text / question | Suggested reviewer |
+|---|---|---|---|
+| /services/functional-capacity-evaluation.html | Functional Capacity Evaluation (FCE) in Sterling Heights, MI | "Insurance considerations": "Skilled physical therapy is a standard benefit under Medicare, commercial plans, Michigan auto no-fault, and workers' compensation; coverage always depends on your specific plan and medical necessity." On an FCE page this can read as saying a health plan pays for the FCE. FCEs are commonly paid by the referring payer, employer or attorney. Confirm, or supply FCE-specific wording (coverage specifics are held for review). | Zubair Fayyaz, PT, DPT (FCE) |
+
+Non-clinical edit for awareness (this run): MedicalClinic markup on 14 pages no longer states the planned hours as current hours. No visible text changed.
+
 ## Clinical review — RESOLVED 2026-12-12 (approved, byline stamped)
 
 **2026-12-12 — the FCE reference page was published without a byline, then approved the same day.** Yousef confirmed with Zubair, who approved his reviews on 2026-12-12. The dated reviewer byline ("Reviewed by Zubair Fayyaz, PT, DPT — December 12, 2026") plus `reviewedBy` + `lastReviewed` (on the WebPage node, per ci_static) were added and shipped. The date is the real review date (today), not back-dated.

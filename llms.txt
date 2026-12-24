@@ -56,7 +56,7 @@
 - /programs/for-attorneys.html : documentation standards for attorneys
 
 ## Locations
-- /locations/sterling-heights-mi/ : first clinic — 44056 Mound Rd, Suite 103, Sterling Heights, MI 48314 (opening February 2027; not yet accepting in-clinic visits)
+- /locations/sterling-heights-mi/ : Proof's one clinic — 44056 Mound Rd, Suite 103, Sterling Heights, MI 48314 (opening February 2027; not yet accepting in-clinic visits; planned hours Mon–Fri 7a–7p, Sat 8a–1p, final hours published before opening)
 
 ## Free tools
 - /tools/ : all free tools and calculators
