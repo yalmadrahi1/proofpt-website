@@ -71,7 +71,7 @@
 - /guides/physical-therapy-after-car-accident.html : step-by-step first 30 days of PT after a Michigan crash (PIP claim, costs, deadlines)
 - /guides/michigan-no-fault-physical-therapy-guide.html : consumer guide to Michigan no-fault PT coverage
 - /guides/physical-therapy-without-referral-michigan.html : Michigan direct access explained
-- /guides/physical-therapy-cost-michigan.html : real PT costs in Michigan by payer
+- /guides/physical-therapy-cost-michigan.html : PT costs in Michigan by payer, with the 2027 Medicare Part B deductible and therapy threshold from CMS
 - /guides/workers-comp-physical-therapy-michigan.html : Michigan workers' comp PT rights incl. the 28-day provider-choice rule
 - /guides/michigan-work-injury-statistics.html : original data resource — Michigan 2024 workplace-injury statistics from the BLS, by industry
 - /guides/michigan-car-accident-statistics.html : original data resource — Michigan 2024 traffic-crash statistics (288,880 crashes, 71,316 injured); Southeast Michigan crash types, rear-end collisions lead at 31%

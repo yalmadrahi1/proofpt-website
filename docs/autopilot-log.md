@@ -13,6 +13,16 @@ Newest run first. Keep the last 20 runs.
 
 ## Runs
 
+### 2026-12-25: daily growth run
+
+**Data used:** Semrush site audit info only (100 units; 1,050 left): crawl finished Dec 23, 0 errors, 8 warnings, 23 notices. No position read (units below the 5,000 floor). The home page and the request page were opened live: both load, call links and the request form are present. The January 2027 core update is still listed as active, so no titles or page rewrites.
+
+1. **Cost guide, 2027 Medicare figures** (goals P6, P7). It is the top Search Console page (1,184 impressions, 6 clicks, Dec 12 read) and its title says 2027, but it gave no 2027 Medicare numbers. Added the $292 Part B deductible, the usual 20% share and the $2,540 therapy threshold, one matching question in the FAQ and its markup, and links to the CMS and Medicare.gov sources opened this run. Replace the figures each November.
+2. **Direct access guide:** quotes and links MCL 333.17820 (read this run, current through PA 114 of 2026). "Per episode" removed because the statute does not say it. Senate Bill 144 (2025) would add duties to this law; the statute read this run does not include it. Re-check at the next annual review.
+3. **FCE service page** (goals P1, P2): the referral section had only a phone number and an email. Added a "Send an FCE referral" button to the existing /refer.html form. The form itself is unchanged.
+
+No clinical text changed. Baselines: the cost guide figures above; FCE ranks from Dec 16. Review effect from Jan 22, 2027.
+
 ### 2026-12-24 — scheduled autopilot
 
 **Google guidance checked (2026-12-24):** **December 2026 core update: completed Dec 18, 2026** (launched Dec 2, 16-day rollout; Google quote "The rollout was complete as of December 18, 2026", via Search Engine Roundtable Dec 18 and Marketing4eCommerce Dec 18). This corrects the Dec 17 entry's "started Nov 24" reading. The official status dashboard (stored copy, last updated Dec 23 18:39 PST) lists **"January 2027 core update" as Active, start Dec 16 2026 10:00 PST**, impacting Ranking, with no end time. Treated as rolling. **Gap:** the official incident page for the Dec 2026 update and the Search Central changelog (developers.google.com/search/updates) could not be opened (fetch permission not answered), so no new documentation entries were checked this run. Impact on Proof: no title/meta/body rewrites, no index removals. Technical accuracy fixes only. Core-update impact analysis: the earliest full post-completion week is Dec 19–25, so the comparison can run from Dec 26 at the earliest. It needs Search Console, and the January update (if it is rolling) will overlap it. Search Console, GA4, GBP and the generative-AI setting: not accessible from this session (unchanged).
