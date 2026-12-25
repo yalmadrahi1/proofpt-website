@@ -100,6 +100,16 @@ No clinical statement changed; no new review needed.
 
 Non-clinical edit for awareness (this run): MedicalClinic markup on 14 pages no longer states the planned hours as current hours. No visible text changed.
 
+### 2026-12-25 (daily growth run, non-clinical: payment figures, statute citation, one button)
+
+No clinical statement changed; the review dates on the pages are unchanged.
+
+| Page | Change |
+|---|---|
+| /guides/physical-therapy-cost-michigan.html | 2027 Medicare Part B deductible, 20% share and therapy threshold added, with CMS and Medicare.gov sources |
+| /guides/physical-therapy-without-referral-michigan.html | 21 days or 10 treatments now quoted from MCL 333.17820, with a link |
+| /services/functional-capacity-evaluation.html | "Send an FCE referral" button to the existing referral form |
+
 ## Clinical review — RESOLVED 2026-12-12 (approved, byline stamped)
 
 **2026-12-12 — the FCE reference page was published without a byline, then approved the same day.** Yousef confirmed with Zubair, who approved his reviews on 2026-12-12. The dated reviewer byline ("Reviewed by Zubair Fayyaz, PT, DPT — December 12, 2026") plus `reviewedBy` + `lastReviewed` (on the WebPage node, per ci_static) were added and shipped. The date is the real review date (today), not back-dated.
