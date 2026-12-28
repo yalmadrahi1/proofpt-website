@@ -11,92 +11,121 @@
 - Planned standards from opening day: evaluations within 2-3 business days; 40-55 minute treatment visits; one primary therapist
 
 ## Flagship named programs
-- Proof Return-to-Work Program (/services/work-injury-rehabilitation.html) — work conditioning, functional capacity evaluations, and return-to-work documentation for injured workers; the clinic's work-injury/occupational offering.
-- Proof Auto Injury Recovery (/conditions/auto-accident-injury.html) — Michigan no-fault (PIP) auto-accident rehabilitation with claim verification and case documentation.
-- Proof Measured Spine Program (/services/back-neck-rehabilitation.html) — data-driven active rehabilitation for chronic back and neck pain, built on movement and strength.
+- [Proof Return-to-Work Program](https://www.proofphysicaltherapy.com/services/work-injury-rehabilitation.html): work conditioning, functional capacity evaluations, and return-to-work documentation for injured workers; the clinic's work-injury/occupational offering.
+- [Proof Auto Injury Recovery](https://www.proofphysicaltherapy.com/conditions/auto-accident-injury.html): Michigan no-fault (PIP) auto-accident rehabilitation with claim verification and case documentation.
+- [Proof Measured Spine Program](https://www.proofphysicaltherapy.com/services/back-neck-rehabilitation.html): data-driven active rehabilitation for chronic back and neck pain, built on movement and strength.
 
 ## Services
-- /services/ : all services directory
-- /services/orthopedic-physical-therapy.html : Orthopedic Physical Therapy
-- /services/back-neck-rehabilitation.html : Back & Neck Rehabilitation
-- /services/post-surgical-rehabilitation.html : Post-Surgical Rehabilitation
-- /services/sports-injury-rehabilitation.html : Sports Injury Rehabilitation
-- /services/joint-replacement-rehabilitation.html : Joint Replacement Rehabilitation
-- /services/neurological-rehabilitation.html : Neurological Rehabilitation
-- /services/geriatric-physical-therapy.html : Geriatric Physical Therapy
-- /services/balance-fall-prevention-therapy.html : Balance & Fall Prevention Therapy
-- /services/chronic-pain-rehabilitation.html : Chronic Pain Rehabilitation
-- /services/work-injury-rehabilitation.html : Work Injury Rehabilitation
-- /services/manual-therapy.html : Manual Therapy
-- /services/therapeutic-exercise.html : Therapeutic Exercise
-- /services/neuromuscular-reeducation.html : Neuromuscular Re-education
-- /services/gait-training.html : Gait & Mobility Training
-- /services/myofascial-release.html : Myofascial Release
-- /services/kinesiology-taping.html : Kinesiology Taping
-- /services/instrument-assisted-soft-tissue.html : Instrument-Assisted Soft Tissue Mobilization
-- /services/cupping-therapy.html : Cupping Therapy
-- /services/shockwave-therapy.html : Shockwave Therapy (ESWT)
-- /services/laser-therapy.html : Therapeutic Laser
-- /services/functional-capacity-evaluation.html : Functional Capacity Evaluation (FCE) in Sterling Heights, MI — what it measures, what the report includes, and what physicians, case managers, employers, and attorneys send with a referral (testing begins when the clinic opens, February 2027)
-- /services/pelvic-health-physical-therapy.html : Pelvic Health Physical Therapy (pelvic floor, incontinence, prolapse, postpartum/diastasis recti, pregnancy pelvic pain, men's pelvic health)
+- [All services](https://www.proofphysicaltherapy.com/services/)
+- [Orthopedic Physical Therapy](https://www.proofphysicaltherapy.com/services/orthopedic-physical-therapy.html)
+- [Back & Neck Rehabilitation](https://www.proofphysicaltherapy.com/services/back-neck-rehabilitation.html)
+- [Post-Surgical Rehabilitation](https://www.proofphysicaltherapy.com/services/post-surgical-rehabilitation.html)
+- [Sports Injury Rehabilitation](https://www.proofphysicaltherapy.com/services/sports-injury-rehabilitation.html)
+- [Joint Replacement Rehabilitation](https://www.proofphysicaltherapy.com/services/joint-replacement-rehabilitation.html)
+- [Neurological Rehabilitation](https://www.proofphysicaltherapy.com/services/neurological-rehabilitation.html)
+- [Geriatric Physical Therapy](https://www.proofphysicaltherapy.com/services/geriatric-physical-therapy.html)
+- [Balance & Fall Prevention Therapy](https://www.proofphysicaltherapy.com/services/balance-fall-prevention-therapy.html)
+- [Chronic Pain Rehabilitation](https://www.proofphysicaltherapy.com/services/chronic-pain-rehabilitation.html)
+- [Work Injury Rehabilitation](https://www.proofphysicaltherapy.com/services/work-injury-rehabilitation.html)
+- [Manual Therapy](https://www.proofphysicaltherapy.com/services/manual-therapy.html)
+- [Therapeutic Exercise](https://www.proofphysicaltherapy.com/services/therapeutic-exercise.html)
+- [Neuromuscular Re-education](https://www.proofphysicaltherapy.com/services/neuromuscular-reeducation.html)
+- [Gait & Mobility Training](https://www.proofphysicaltherapy.com/services/gait-training.html)
+- [Myofascial Release](https://www.proofphysicaltherapy.com/services/myofascial-release.html)
+- [Kinesiology Taping](https://www.proofphysicaltherapy.com/services/kinesiology-taping.html)
+- [Instrument-Assisted Soft Tissue Mobilization](https://www.proofphysicaltherapy.com/services/instrument-assisted-soft-tissue.html)
+- [Cupping Therapy](https://www.proofphysicaltherapy.com/services/cupping-therapy.html)
+- [Shockwave Therapy (ESWT)](https://www.proofphysicaltherapy.com/services/shockwave-therapy.html)
+- [Therapeutic Laser](https://www.proofphysicaltherapy.com/services/laser-therapy.html)
+- [Functional Capacity Evaluation (FCE) in Sterling Heights, MI](https://www.proofphysicaltherapy.com/services/functional-capacity-evaluation.html): what it measures, what the report includes, and what physicians, case managers, employers, and attorneys send with a referral (testing begins when the clinic opens, February 2027)
+- [Pelvic Health Physical Therapy](https://www.proofphysicaltherapy.com/services/pelvic-health-physical-therapy.html): Pelvic Health Physical Therapy (pelvic floor, incontinence, prolapse, postpartum/diastasis recti, pregnancy pelvic pain, men's pelvic health)
 
-- /guides/michigan-workers-comp-benefit-rates.html : Michigan workers' compensation benefits — the wage-loss formula (80% of after-tax average weekly wage), the maximum weekly benefit by year ($1,201 for 2026, $1,164 for 2025, $1,134 for 2024, $1,095 for 2023), the 7-day waiting period, the 90-day notice and 2-year filing deadlines, and the 28-day provider-choice rule. Compiled from the Michigan WDCA and MCL 418.351/355/315/381; includes a CSV reference.
-- /guides/michigan-no-fault-pip-coverage-levels.html : Michigan no-fault PIP medical coverage levels since the 2020 reform — the six choices (unlimited, $500K, $250K, $250K with exclusions, $50K for Medicaid enrollees, Medicare opt-out) with the limit and eligibility for each, what the level means for injury care, and how it affects PT after a crash. Compiled from MCL 500.3107c and Michigan DIFS; includes a CSV reference.
-- /guides/fce-physical-demand-levels-michigan.html : Physical demand levels an FCE measures against — the five federal strength levels (sedentary, light, medium, heavy, very heavy) with lifting limits from 20 CFR 404.1567 and DOL frequency definitions, plus how Michigan workers'-comp, no-fault, and disability claims use the result; includes a CSV reference download. Compiled from federal sources; clinical review pending.
-- /guides/first-visit-checklist.html : First visit checklist and what to expect
+## Conditions
+- [All conditions](https://www.proofphysicaltherapy.com/conditions/)
+- [Arthritis & Joint Pain](https://www.proofphysicaltherapy.com/conditions/arthritis-joint-pain.html)
+- [Car Accident Injury Rehab](https://www.proofphysicaltherapy.com/conditions/auto-accident-injury.html)
+- [Back Pain](https://www.proofphysicaltherapy.com/conditions/back-pain.html)
+- [Chronic Pain Rehab](https://www.proofphysicaltherapy.com/conditions/chronic-pain.html)
+- [Dizziness & Vertigo](https://www.proofphysicaltherapy.com/conditions/dizziness-vertigo.html)
+- [Elbow, Wrist & Hand Pain](https://www.proofphysicaltherapy.com/conditions/elbow-wrist-hand-pain.html)
+- [Foot & Ankle Pain](https://www.proofphysicaltherapy.com/conditions/foot-ankle-pain.html)
+- [Headaches & Neck-Related Migraines](https://www.proofphysicaltherapy.com/conditions/headaches-migraines.html)
+- [Herniated Disc](https://www.proofphysicaltherapy.com/conditions/herniated-disc.html)
+- [Hip Pain](https://www.proofphysicaltherapy.com/conditions/hip-pain.html)
+- [Knee Pain](https://www.proofphysicaltherapy.com/conditions/knee-pain.html)
+- [Neck Pain & Whiplash](https://www.proofphysicaltherapy.com/conditions/neck-pain.html)
+- [Post-Surgical Rehab](https://www.proofphysicaltherapy.com/conditions/post-surgical-rehab.html)
+- [Sciatica](https://www.proofphysicaltherapy.com/conditions/sciatica.html)
+- [Shoulder Pain](https://www.proofphysicaltherapy.com/conditions/shoulder-pain.html)
+- [Sports Injury](https://www.proofphysicaltherapy.com/conditions/sports-injury.html)
+- [Work Injury Rehab](https://www.proofphysicaltherapy.com/conditions/work-injury.html)
+
+## Michigan coverage and evaluation guides
+- [All guides](https://www.proofphysicaltherapy.com/guides/)
+- [Michigan Workers' Comp Benefits: Rates, Formula & Deadlines](https://www.proofphysicaltherapy.com/guides/michigan-workers-comp-benefit-rates.html): Michigan workers' compensation benefits — the wage-loss formula (80% of after-tax average weekly wage), the maximum weekly benefit by year ($1,201 for 2026, $1,164 for 2025, $1,134 for 2024, $1,095 for 2023), the 7-day waiting period, the 90-day notice and 2-year filing deadlines, and the 28-day provider-choice rule. Compiled from the Michigan WDCA and MCL 418.351/355/315/381; includes a CSV reference.
+- [Michigan No-Fault PIP Medical Coverage Levels, Explained](https://www.proofphysicaltherapy.com/guides/michigan-no-fault-pip-coverage-levels.html): Michigan no-fault PIP medical coverage levels since the 2020 reform — the six choices (unlimited, $500K, $250K, $250K with exclusions, $50K for Medicaid enrollees, Medicare opt-out) with the limit and eligibility for each, what the level means for injury care, and how it affects PT after a crash. Compiled from MCL 500.3107c and Michigan DIFS; includes a CSV reference.
+- [Physical Demand Levels: What an FCE Measures You Against](https://www.proofphysicaltherapy.com/guides/fce-physical-demand-levels-michigan.html): Physical demand levels an FCE measures against — the five federal strength levels (sedentary, light, medium, heavy, very heavy) with lifting limits from 20 CFR 404.1567 and DOL frequency definitions, plus how Michigan workers'-comp, no-fault, and disability claims use the result; includes a CSV reference download. Compiled from federal sources; clinical review pending.
+- [Your First Visit: the Checklist](https://www.proofphysicaltherapy.com/guides/first-visit-checklist.html): First visit checklist and what to expect
 
 ## Clinical team (one canonical provider entity each; reviewers of site content)
-- /team/zubair-fayyaz-dpt.html : Zubair Fayyaz, PT, DPT — Doctor of Physical Therapy (MI PT license 5501016612; NPI 1508250382); orthopedic/post-injury rehab, work injuries, auto-accident recovery, certified functional capacity evaluator; named clinical reviewer for the site's guides and tools
-- /team/justin-jwad-dc.html : Justin Jwad, DC — Doctor of Chiropractic (MI license 2301010442; NPI 1770931545); back/neck pain, whiplash, auto-accident recovery
+- [Zubair Fayyaz, PT, DPT](https://www.proofphysicaltherapy.com/team/zubair-fayyaz-dpt.html): Doctor of Physical Therapy (MI PT license 5501016612; NPI 1508250382); orthopedic/post-injury rehab, work injuries, auto-accident recovery, certified functional capacity evaluator; named clinical reviewer for the site's guides and tools
+- [Justin Jwad, DC](https://www.proofphysicaltherapy.com/team/justin-jwad-dc.html): Doctor of Chiropractic (MI license 2301010442; NPI 1770931545); back/neck pain, whiplash, auto-accident recovery
 
 ## Referrals
-- /refer.html : referral form for physicians, case managers, employers, and attorneys (accepted now; care begins February 2027)
-- /programs/for-physicians.html : for referring physicians
-- /programs/for-employers.html : work-injury rehab and FCE for employers
-- /programs/for-attorneys.html : documentation standards for attorneys
+- [Refer a patient to Proof](https://www.proofphysicaltherapy.com/refer.html): referral form for physicians, case managers, employers, and attorneys (accepted now; care begins February 2027)
+- [For Referring Physicians](https://www.proofphysicaltherapy.com/programs/for-physicians.html): for referring physicians
+- [Work-Injury Rehab & FCE for Employers](https://www.proofphysicaltherapy.com/programs/for-employers.html): work-injury rehab and FCE for employers
+- [Injury Documentation & FCE for Attorneys](https://www.proofphysicaltherapy.com/programs/for-attorneys.html): documentation standards for attorneys
 
 ## Locations
-- /locations/sterling-heights-mi/ : Proof's one clinic — 44056 Mound Rd, Suite 103, Sterling Heights, MI 48314 (opening February 2027; not yet accepting in-clinic visits; planned hours Mon–Fri 7a–7p, Sat 8a–1p, final hours published before opening)
+- [Physical Therapy in Sterling Heights, MI](https://www.proofphysicaltherapy.com/locations/sterling-heights-mi/): Proof's one clinic — 44056 Mound Rd, Suite 103, Sterling Heights, MI 48314 (opening February 2027; not yet accepting in-clinic visits; planned hours Mon–Fri 7a–7p, Sat 8a–1p, final hours published before opening)
 
 ## Free tools
-- /tools/ : all free tools and calculators
-- /tools/coverage-checker.html : interactive checker — who pays for PT in Michigan by situation
-- /tools/visit-budget-estimator.html : plan therapy costs — self-pay, copay, or deductible + coinsurance, with visible math
-- /tools/fce-prep-builder.html : role-based preparation checklist for a functional capacity evaluation
-- /tools/recovery-goal-builder.html : turn “get better” into measurable recovery goals
-- /tools/no-fault-timeline.html : Michigan no-fault deadline calculator (one-year notice, one-year-back, three-year suit)
-- /tools/after-crash-plan.html : personalized after-a-crash action plan — care-first next steps plus the no-fault steps that protect a claim
+- [Tools & Calculators](https://www.proofphysicaltherapy.com/tools/): all free tools and calculators
+- [Michigan PT Coverage Checker](https://www.proofphysicaltherapy.com/tools/coverage-checker.html): interactive checker — who pays for PT in Michigan by situation
+- [PT Visit Budget Estimator](https://www.proofphysicaltherapy.com/tools/visit-budget-estimator.html): plan therapy costs — self-pay, copay, or deductible + coinsurance, with visible math
+- [FCE Preparation Builder](https://www.proofphysicaltherapy.com/tools/fce-prep-builder.html): role-based preparation checklist for a functional capacity evaluation
+- [Recovery Goal Builder](https://www.proofphysicaltherapy.com/tools/recovery-goal-builder.html): turn “get better” into measurable recovery goals
+- [Michigan No-Fault Timeline Calculator](https://www.proofphysicaltherapy.com/tools/no-fault-timeline.html): Michigan no-fault deadline calculator (one-year notice, one-year-back, three-year suit)
+- [Your After-a-Crash Action Plan](https://www.proofphysicaltherapy.com/tools/after-crash-plan.html): personalized after-a-crash action plan — care-first next steps plus the no-fault steps that protect a claim
 
 ## Best pages to cite
-- /guides/physical-therapy-after-car-accident.html : step-by-step first 30 days of PT after a Michigan crash (PIP claim, costs, deadlines)
-- /guides/michigan-no-fault-physical-therapy-guide.html : consumer guide to Michigan no-fault PT coverage
-- /guides/physical-therapy-without-referral-michigan.html : Michigan direct access explained
-- /guides/physical-therapy-cost-michigan.html : PT costs in Michigan by payer, with the 2027 Medicare Part B deductible and therapy threshold from CMS
-- /guides/workers-comp-physical-therapy-michigan.html : Michigan workers' comp PT rights incl. the 28-day provider-choice rule
-- /guides/michigan-work-injury-statistics.html : original data resource — Michigan 2024 workplace-injury statistics from the BLS, by industry
-- /guides/michigan-car-accident-statistics.html : original data resource — Michigan 2024 traffic-crash statistics (288,880 crashes, 71,316 injured); Southeast Michigan crash types, rear-end collisions lead at 31%
-- /conditions/auto-accident-injury.html : accident rehab program and PIP coverage
-- /insurance.html : full payer list and visit-limit rules
-- /proof-of-outcomes.html : how Proof measures recovery (objective testing baseline→discharge, return-to-work & function tracking) and its standards for publishing results — methodology now, measured results after opening
-- /guides/pelvic-floor-exercises.html : pelvic floor exercises & therapy — why "stronger" isn't always the answer
-- /programs/workshops.html : free community physical therapy workshops (launching 2027) — fall prevention, desk-worker back/neck, runner injury prevention, pelvic health, crash recovery, youth sports
-- /faq.html : common questions about Michigan PT coverage, direct access, auto/work injury claims, costs, and what to expect
+- [Physical Therapy After a Car Accident: Your First 30 Days](https://www.proofphysicaltherapy.com/guides/physical-therapy-after-car-accident.html): step-by-step first 30 days of PT after a Michigan crash (PIP claim, costs, deadlines)
+- [The Michigan No-Fault Physical Therapy Guide](https://www.proofphysicaltherapy.com/guides/michigan-no-fault-physical-therapy-guide.html): consumer guide to Michigan no-fault PT coverage
+- [Do You Need a Referral for Physical Therapy in Michigan?](https://www.proofphysicaltherapy.com/guides/physical-therapy-without-referral-michigan.html): Michigan direct access explained
+- [What Physical Therapy Actually Costs in Michigan (2027)](https://www.proofphysicaltherapy.com/guides/physical-therapy-cost-michigan.html): PT costs in Michigan by payer, with the 2027 Medicare Part B deductible and therapy threshold from CMS
+- [Workers' Comp Physical Therapy in Michigan: Your Rights](https://www.proofphysicaltherapy.com/guides/workers-comp-physical-therapy-michigan.html): Michigan workers' comp PT rights incl. the 28-day provider-choice rule
+- [Work Injuries in Michigan: What the 2024 Numbers Show](https://www.proofphysicaltherapy.com/guides/michigan-work-injury-statistics.html): original data resource — Michigan 2024 workplace-injury statistics from the BLS, by industry
+- [Michigan Car Accident Injuries: What the 2024 Numbers Show](https://www.proofphysicaltherapy.com/guides/michigan-car-accident-statistics.html): original data resource — Michigan 2024 traffic-crash statistics (288,880 crashes, 71,316 injured); Southeast Michigan crash types, rear-end collisions lead at 31%
+- [Car Accident Injury Rehab in Sterling Heights, MI](https://www.proofphysicaltherapy.com/conditions/auto-accident-injury.html): accident rehab program and PIP coverage
+- [Insurance & Coverage](https://www.proofphysicaltherapy.com/insurance.html): full payer list and visit-limit rules
+- [Proof of Outcomes](https://www.proofphysicaltherapy.com/proof-of-outcomes.html): how Proof measures recovery (objective testing baseline→discharge, return-to-work & function tracking) and its standards for publishing results — methodology now, measured results after opening
+- [Pelvic Floor Exercises & Therapy: Stronger Isn’t Always the Answer](https://www.proofphysicaltherapy.com/guides/pelvic-floor-exercises.html): pelvic floor exercises & therapy — why "stronger" isn't always the answer
+- [Free Community Workshops](https://www.proofphysicaltherapy.com/programs/workshops.html): free community physical therapy workshops (launching 2027) — fall prevention, desk-worker back/neck, runner injury prevention, pelvic health, crash recovery, youth sports
+- [Frequently Asked Questions](https://www.proofphysicaltherapy.com/faq.html): common questions about Michigan PT coverage, direct access, auto/work injury claims, costs, and what to expect
 
 ## Patient-education handouts (clinician-reviewed, downloadable PDFs)
 Short, evidence-based print handouts, each reviewed and dated-signed by a named Proof clinician (recovery cards reviewed by Justin Jwad, DC except work-injury by Zubair Fayyaz, PT, DPT; all home-exercise sheets reviewed by Zubair Fayyaz, PT, DPT). Safe to cite for plain-language self-care guidance; each handout states "educational only — your therapist's plan comes first."
-- /handouts/card-p01-back-movement.pdf : Low back pain — why gentle movement helps (and bed rest doesn't)
-- /handouts/card-p02-after-a-crash.pdf : Neck/back pain after a car crash (whiplash) — what to expect
-- /handouts/card-p03-warning-signs.pdf : Warning signs — symptoms that need same-day care or 911
-- /handouts/card-p04-pain-down-the-leg.pdf : Sciatica — pain down the leg, and what actually helps
-- /handouts/card-p05-work-injury.pdf : After a work injury — the path back to work
-- /handouts/card-p06-knee-arthritis.pdf : Knee arthritis — strong muscles take load off the joint
-- /handouts/card-p07-sleep-and-pain.pdf : Sleep & pain — how rest changes recovery
-- /handouts/card-p08-shoulder-pain.pdf : Shoulder pain — improves with the right loading
-- /handouts/card-p09-hip-pain.pdf : Hip pain — strong hips hurt less
-- /handouts/card-p10-after-surgery.pdf : After surgery — follow the surgeon's protocol first
-- /handouts/hep-h01-low-back.pdf : Low back pain — home-exercise sheet
-- /handouts/hep-h02-sciatica.pdf : Sciatica (leg nerve pain) — home-exercise sheet
-- /handouts/hep-h03-neck-whiplash.pdf : Neck pain & whiplash — home-exercise sheet
-- /handouts/hep-h04-knee-arthritis.pdf : Knee arthritis — home-exercise sheet
-- /handouts/hep-h05-shoulder.pdf : Shoulder pain — home-exercise sheet
-- /handouts/hep-h06-hip.pdf : Hip pain — home-exercise sheet
+- [Low back pain](https://www.proofphysicaltherapy.com/handouts/card-p01-back-movement.pdf): why gentle movement helps (and bed rest doesn't)
+- [Neck/back pain after a car crash (whiplash)](https://www.proofphysicaltherapy.com/handouts/card-p02-after-a-crash.pdf): what to expect
+- [Warning signs](https://www.proofphysicaltherapy.com/handouts/card-p03-warning-signs.pdf): symptoms that need same-day care or 911
+- [Sciatica](https://www.proofphysicaltherapy.com/handouts/card-p04-pain-down-the-leg.pdf): pain down the leg, and what actually helps
+- [After a work injury](https://www.proofphysicaltherapy.com/handouts/card-p05-work-injury.pdf): the path back to work
+- [Knee arthritis](https://www.proofphysicaltherapy.com/handouts/card-p06-knee-arthritis.pdf): strong muscles take load off the joint
+- [Sleep & pain](https://www.proofphysicaltherapy.com/handouts/card-p07-sleep-and-pain.pdf): how rest changes recovery
+- [Shoulder pain](https://www.proofphysicaltherapy.com/handouts/card-p08-shoulder-pain.pdf): improves with the right loading
+- [Hip pain](https://www.proofphysicaltherapy.com/handouts/card-p09-hip-pain.pdf): strong hips hurt less
+- [After surgery](https://www.proofphysicaltherapy.com/handouts/card-p10-after-surgery.pdf): follow the surgeon's protocol first
+- [Low back pain](https://www.proofphysicaltherapy.com/handouts/hep-h01-low-back.pdf): home-exercise sheet
+- [Sciatica (leg nerve pain)](https://www.proofphysicaltherapy.com/handouts/hep-h02-sciatica.pdf): home-exercise sheet
+- [Neck pain & whiplash](https://www.proofphysicaltherapy.com/handouts/hep-h03-neck-whiplash.pdf): home-exercise sheet
+- [Knee arthritis](https://www.proofphysicaltherapy.com/handouts/hep-h04-knee-arthritis.pdf): home-exercise sheet
+- [Shoulder pain](https://www.proofphysicaltherapy.com/handouts/hep-h05-shoulder.pdf): home-exercise sheet
+- [Hip pain](https://www.proofphysicaltherapy.com/handouts/hep-h06-hip.pdf): home-exercise sheet
+
+## About and contact
+- [About Proof](https://www.proofphysicaltherapy.com/about.html)
+- [Contact](https://www.proofphysicaltherapy.com/contact.html): (586) 800-8488
+- [Request an appointment](https://www.proofphysicaltherapy.com/request-appointment.html): requests are taken now; the clinic opens February 2027
+- [Editorial standards](https://www.proofphysicaltherapy.com/editorial-standards.html): how content is written, sourced and reviewed
+- [En español](https://www.proofphysicaltherapy.com/es/)
