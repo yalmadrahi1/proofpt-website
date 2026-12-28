@@ -134,6 +134,9 @@ lp = os.path.join(root, "llms.txt")
 if os.path.exists(lp):
     for m in BANNED.finditer(open(lp, encoding="utf-8").read()):
         problems.append(f"llms.txt: banned claim '{m.group(0)}'")
+    for h in ("Who we are", "What we do", "Where we work", "Why choose us"):
+        if f"\n## {h}\n" not in open(lp, encoding="utf-8").read():
+            problems.append(f"llms.txt: missing section '{h}'")
     # Every link in llms.txt must reach a real file (added Dec 27, 2026).
     for u in re.findall(r"\]\(https://www\.proofphysicaltherapy\.com(/[^)#]*)", open(lp, encoding="utf-8").read()):
         f = os.path.join(root, u.lstrip("/"))
