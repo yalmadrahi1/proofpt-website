@@ -110,6 +110,14 @@ No clinical statement changed; the review dates on the pages are unchanged.
 | /guides/physical-therapy-without-referral-michigan.html | 21 days or 10 treatments now quoted from MCL 333.17820, with a link |
 | /services/functional-capacity-evaluation.html | "Send an FCE referral" button to the existing referral form |
 
+### 2026-12-31 (autopilot, non-clinical: opening-date wording only)
+
+No clinical statement changed; the page keeps its earlier review line.
+
+| Page | Change |
+|---|---|
+| /guides/insurance-visits-reset-january.html | three bullets: "book early" / "Evaluations booked in the first weeks" / "we'll run your numbers" replaced with Proof opens February 2027, a request is not an appointment, December care goes to the current provider |
+
 ## Clinical review — RESOLVED 2026-12-12 (approved, byline stamped)
 
 **2026-12-12 — the FCE reference page was published without a byline, then approved the same day.** Yousef confirmed with Zubair, who approved his reviews on 2026-12-12. The dated reviewer byline ("Reviewed by Zubair Fayyaz, PT, DPT — December 12, 2026") plus `reviewedBy` + `lastReviewed` (on the WebPage node, per ci_static) were added and shipped. The date is the real review date (today), not back-dated.
