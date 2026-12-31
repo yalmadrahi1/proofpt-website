@@ -62,7 +62,8 @@ def schema_problems(rel, node):
 BANNED = re.compile(r"(?:typically|usually|often) \$0|nothing out of pocket|owe nothing|usually nothing|"
                     r"little (?:to|or) no (?:out-of-pocket|cost)|computeri[sz]ed|"
                     r"all major plans|all (?:auto )?(?:no-fault )?carriers|\bno visit cap\b|a menudo \$0|computarizad|"
-                    r"need care today|necesita atención hoy|patients, seen this week", re.I)
+                    r"need care today|necesita atención hoy|patients, seen this week|"
+                    r"\bbook early\b|booked in the first weeks|we'll run your numbers", re.I)
 
 pages = 0
 titles = {}

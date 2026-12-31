@@ -4,7 +4,8 @@ Newest run first. Keep the last 20 runs.
 
 ## Waiting for the clinical reviewer
 
-- (none) — /guides/fce-physical-demand-levels-michigan.html was approved by Zubair Fayyaz, PT, DPT on 2026-12-12 (relayed by Yousef); dated byline + reviewedBy/lastReviewed schema stamped and shipped same day.
+- **Open question (flagged 2026-12-24, no change made):** /services/functional-capacity-evaluation.html "Insurance considerations" wording vs who usually pays for an FCE. Zubair Fayyaz, PT, DPT to confirm or rewrite (row in docs/clinical-review-queue.md).
+- Earlier: /guides/fce-physical-demand-levels-michigan.html was approved by Zubair Fayyaz, PT, DPT on 2026-12-12 (relayed by Yousef); dated byline + reviewedBy/lastReviewed schema stamped and shipped same day.
 
 ## Approved
 
@@ -12,6 +13,26 @@ Newest run first. Keep the last 20 runs.
 - **2026-12-03 — FCE service page reviewed-by byline (PR #23).** /services/functional-capacity-evaluation.html stamped "Reviewed by Zubair Fayyaz, PT, DPT on November 25, 2026" + `accountablePerson`/`reviewedBy`/`lastReviewed` schema, from the recorded 2026-11-25 approval; the rank-experiment freeze lifted with the Dec 2 read.
 
 ## Runs
+
+### 2026-12-31 — scheduled autopilot
+
+**Google guidance checked (2026-12-31):** Google Search Status Dashboard incident pages read (stored copies): December 2025, March 2026 core updates and February 2026 Discover update, all completed. **January 2027 core update:** preannounced (Google: "scheduled to be released in January 2027", focus on freshness and longer, complex questions; via Search Engine Roundtable). No start found on the dashboard pages read this run; the Dec 24 entry read it as listed active from Dec 16. Treated as imminent or rolling either way: no title, meta or body rewrites. **Gap:** the dashboard's main incident list and the Search Central changelog were not opened this run. Search Console, GA4, GBP and the generative-AI setting: not accessible from this session (unchanged).
+
+**Dec 1 re-check:** still no decision recorded. Eastpointe/Roseville and the 8 short condition pages left untouched.
+
+**Data used:** Semrush connector refused the first call (no API units left; 0 units used). No Projects tool in this session, so the weekly-rank, new-baseline and semrush-monthly docs were not read. Newest per-keyword data is Dec 16 (15 days old, over the 14-day limit), newest crawl Dec 23. So this run was limited to technical and accuracy fixes. Repo audit: 167 pages, ci_static 0 problems before the change.
+
+**PR:** branch autopilot/2026-12-31-run (number in the PR list). Pre-approved scope: opening-date clarity and tests. No clinical statement changed.
+
+1. **January reset guide no longer implies Proof can be booked now** (guides/insurance-visits-reset-january.html). The page peaks this week (benefits reset Jan 1) and said "book early", "Evaluations booked in the first weeks" and "we'll run your numbers" about December care, which Proof cannot give before February 2027. The three bullets now say Proof opens in February 2027, a request is not an appointment, and December care is for the current provider. Clinical text unchanged. dateModified and sitemap lastmod set to 2026-12-31. Baseline: 3 open-now phrases. Acceptance: 0, enforced by CI. Follow-up: Jan 7.
+2. **About page:** "Same-week evaluations" now reads "as our planned standard from opening day" (about.html), matching the FAQ.
+3. **Test:** ci_static bans "book early", "booked in the first weeks" and "we'll run your numbers" (verified: fails on the old guide, passes now).
+
+**Skipped, and why:** no Semrush reads (no units); no title/meta/body work for P1/P3 (data over 14 days old and a core update imminent or rolling); no new pages; footer "© 2026" left until the Jan 7 run (it becomes stale on Jan 1); FCE and Macomb pages not touched.
+
+**Decisions/access needed:** Semrush units (top-up or the monthly reset); a Search Console pull for the Dec 1 decision rule (Ali, A9).
+
+**Measure next run:** January 2027 core update status on the official dashboard; ranking URL for "functional capacity evaluation sterling heights" (P1, due Jan 31) and "physical therapy sterling heights" once units return; update the footer year; first run of January reports the goal table.
 
 ### 2026-12-25: daily growth run
 
