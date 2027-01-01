@@ -14,6 +14,16 @@ Newest run first. Keep the last 20 runs.
 
 ## Runs
 
+### 2027-01-01: daily growth run
+
+**Data used:** own scan of the 167 pages, and web search. Semrush not used (350 units at the last reading, Dec 28, under the 500 floor until the 12th). The January 2027 core update is preannounced; no rollout start was found in the copies read today. Home, request and cost guide pages opened live: all load, with call links and the request form. The 2027 Medicare figures from #45 are now live.
+
+1. **FCE service page** (goals P1, P2, P9): two logistics answers added, with matching FAQ markup: how to arrange an FCE before opening (links to /refer.html and the phone), and what to bring and wear. Both restate the page itself and the published FCE Prep Builder. Two Michigan FCE provider pages read today (a Flint clinic and a hospital system) do not say what to bring. No statement about what an FCE measures or means was changed.
+2. **Links** (goal P8): laser therapy, IASTM and kinesiology taping were linked only from the services index. Two related service pages each now link to them. Baseline 1 page each; now 3.
+3. **Heading order:** 15 pages, including contact, request an appointment and refer, jumped from h1 to h3. Fixed with the same look (screenshots at 390 and 1280 px are pixel-identical to the old pages). ci_static now fails on a skipped level.
+
+**Still waiting:** Zubair Fayyaz, PT, DPT on the FCE page's "Insurance considerations" wording (flagged 2026-12-24). Review effect from Jan 29, 2027.
+
 ### 2026-12-31 — scheduled autopilot
 
 **Google guidance checked (2026-12-31):** Google Search Status Dashboard incident pages read (stored copies): December 2025, March 2026 core updates and February 2026 Discover update, all completed. **January 2027 core update:** preannounced (Google: "scheduled to be released in January 2027", focus on freshness and longer, complex questions; via Search Engine Roundtable). No start found on the dashboard pages read this run; the Dec 24 entry read it as listed active from Dec 16. Treated as imminent or rolling either way: no title, meta or body rewrites. **Gap:** the dashboard's main incident list and the Search Central changelog were not opened this run. Search Console, GA4, GBP and the generative-AI setting: not accessible from this session (unchanged).
