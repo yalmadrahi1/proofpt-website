@@ -87,6 +87,11 @@ for dirpath, dirs, files in os.walk(root):
                 # Semrush flags titles over 70 characters (added Dec 23, 2026).
                 if len(unescape(t.group(1).strip())) > 70:
                     problems.append(f"{rel}: title over 70 characters")
+        # Headings go down one level at a time inside <main> (WCAG 1.3.1; 15 pages jumped from h1 to h3 until Jan 1, 2027).
+        if not noindex and "<main" in html:
+            levels = [int(n) for n in re.findall(r"<h([1-6])[ >]", html[html.index("<main"):].split("</main>")[0])]
+            if any(b - x > 1 for x, b in zip(levels, levels[1:])):
+                problems.append(f"{rel}: skipped heading level in main {levels}")
         # Fonts are served from /assets/fonts: a stylesheet on another host blocks first paint (Core Web Vitals, Dec 23, 2026).
         if "fonts.googleapis.com" in html:
             problems.append(f"{rel}: Google Fonts stylesheet (use /assets/fonts)")
